@@ -5,8 +5,8 @@ import com.android.org.bouncycastle.crypto.BlockCipher;
 
 /**
  * An {@link AEADCipher} based on a {@link BlockCipher}.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface AEADBlockCipher
     extends AEADCipher
 {

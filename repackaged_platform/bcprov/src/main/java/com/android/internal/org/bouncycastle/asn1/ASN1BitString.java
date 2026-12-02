@@ -9,8 +9,8 @@ import com.android.internal.org.bouncycastle.util.Arrays;
 
 /**
  * Base class for BIT STRING objects
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ASN1BitString
     extends ASN1Primitive
     implements ASN1String, ASN1BitStringParser

@@ -20,8 +20,8 @@ import com.android.internal.org.bouncycastle.x509.extension.X509ExtensionUtil;
  * @see com.android.internal.org.bouncycastle.util.Selector
  * @see com.android.internal.org.bouncycastle.x509.X509Store
  * @see com.android.internal.org.bouncycastle.jce.provider.X509StoreCRLCollection
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class X509CRLStoreSelector
     extends X509CRLSelector
     implements Selector

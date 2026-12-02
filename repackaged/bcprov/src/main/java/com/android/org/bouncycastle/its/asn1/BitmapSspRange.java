@@ -17,8 +17,8 @@ import com.android.org.bouncycastle.util.Arrays;
  *         sspBitmask OCTET STRING (SIZE(1..32))
  *     }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BitmapSspRange
     extends ASN1Object
 {

@@ -25,8 +25,8 @@ import com.android.internal.org.bouncycastle.util.Integers;
  *  aACompromise           (10)
  * }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class CRLReason
     extends ASN1Object
 {

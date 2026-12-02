@@ -5,9 +5,7 @@ import com.android.internal.org.bouncycastle.math.raw.Interleave;
 import com.android.internal.org.bouncycastle.util.Longs;
 import com.android.internal.org.bouncycastle.util.Pack;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class GCMUtil
 {
     public static final int SIZE_BYTES = 16;

@@ -17,9 +17,7 @@ import com.android.internal.org.bouncycastle.crypto.params.ECNamedDomainParamete
 import com.android.internal.org.bouncycastle.math.ec.ECCurve;
 import com.android.internal.org.bouncycastle.util.Strings;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SSHNamedCurves
 {
     private static final Map<ASN1ObjectIdentifier, String> oidToName;

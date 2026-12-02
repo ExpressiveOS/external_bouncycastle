@@ -10,8 +10,8 @@ package com.android.org.bouncycastle.asn1;
  * See X.680 section 37.2.
  * <p>
  * Explicit character set escape sequences are not allowed.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DERNumericString
     extends ASN1NumericString
 {

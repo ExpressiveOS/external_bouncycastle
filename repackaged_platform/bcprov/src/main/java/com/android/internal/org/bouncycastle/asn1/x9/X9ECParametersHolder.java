@@ -5,8 +5,8 @@ import com.android.internal.org.bouncycastle.math.ec.ECCurve;
 
 /**
  * A holding class that allows for X9ECParameters to be lazily constructed.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class X9ECParametersHolder
 {
     private ECCurve curve;

@@ -7,8 +7,8 @@ import com.android.org.bouncycastle.util.Arrays;
 
 /**
  * Carrier class for a KEM/KTS secret key plus its encapsulation.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class SecretKeyWithEncapsulation
     implements SecretKey
 {

@@ -96,9 +96,7 @@ import com.android.org.bouncycastle.internal.asn1.cms.GCMParameters;
 import com.android.org.bouncycastle.util.Arrays;
 import com.android.org.bouncycastle.util.Strings;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BaseBlockCipher
     extends BaseWrapCipher
     implements PBE

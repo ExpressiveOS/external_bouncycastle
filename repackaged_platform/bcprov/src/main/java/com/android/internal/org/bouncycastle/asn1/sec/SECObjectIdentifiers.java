@@ -13,8 +13,8 @@ import com.android.internal.org.bouncycastle.asn1.x9.X9ObjectIdentifiers;
  *  secg-scheme OBJECT IDENTIFIER ::= {
  *     iso(1) identified-organization(3) certicom(132) schemes(1) }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface SECObjectIdentifiers
 {
     /** Base OID: 1.3.132.0 */

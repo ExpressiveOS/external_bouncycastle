@@ -30,8 +30,8 @@ import javax.crypto.SecretKeyFactory;
 
 /**
  * Factory interface for instantiating JCA/JCE primitives.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface JcaJceHelper
 {
     Cipher createCipher(

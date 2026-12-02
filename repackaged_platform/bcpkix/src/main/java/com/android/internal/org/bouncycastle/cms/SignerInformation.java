@@ -39,8 +39,8 @@ import com.android.internal.org.bouncycastle.util.io.TeeOutputStream;
 
 /**
  * an expanded SignerInfo block from a CMS Signed message
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SignerInformation
 {
     private final SignerId sid;

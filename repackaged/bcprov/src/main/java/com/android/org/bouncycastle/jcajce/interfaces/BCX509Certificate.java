@@ -6,8 +6,8 @@ import com.android.org.bouncycastle.asn1.x509.TBSCertificate;
 
 /**
  * Interface exposing some additional methods on a BC native certificate object.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface BCX509Certificate
 {
     /**

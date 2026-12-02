@@ -42,8 +42,8 @@ import com.android.internal.org.bouncycastle.util.encoders.Hex;
 
 /**
  * Utility class for dumping ASN.1 objects as (hopefully) human friendly strings.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ASN1Dump
 {
     private static final String  TAB = "    ";

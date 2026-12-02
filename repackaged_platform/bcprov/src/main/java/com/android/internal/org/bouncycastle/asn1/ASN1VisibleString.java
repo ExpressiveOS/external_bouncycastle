@@ -11,8 +11,8 @@ import com.android.internal.org.bouncycastle.util.Strings;
  * <p>
  * Explicit character set escape sequences are not allowed.
  * </p>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ASN1VisibleString
     extends ASN1Primitive
     implements ASN1String

@@ -10,9 +10,7 @@ import com.android.internal.org.bouncycastle.jcajce.provider.config.Configurable
 import com.android.internal.org.bouncycastle.jcajce.provider.symmetric.util.BaseKeyGenerator;
 import com.android.internal.org.bouncycastle.jcajce.provider.symmetric.util.BaseMac;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class MD5
 {
     private MD5()
@@ -22,8 +20,8 @@ public class MD5
 
     /**
      * MD5 HashMac
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class HashMac
         extends BaseMac
     {
@@ -33,9 +31,7 @@ public class MD5
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class KeyGenerator
         extends BaseKeyGenerator
     {
@@ -45,9 +41,7 @@ public class MD5
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     static public class Digest
         extends BCMessageDigest
         implements Cloneable
@@ -67,9 +61,7 @@ public class MD5
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Mappings
         extends DigestAlgorithmProvider
     {

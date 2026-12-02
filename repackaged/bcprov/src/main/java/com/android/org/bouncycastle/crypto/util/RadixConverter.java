@@ -8,8 +8,8 @@ import com.android.org.bouncycastle.util.BigIntegers;
 /**
  * Utility class to convert decimal numbers (BigInteger) into a number in the base provided and the other way round.
  * <p>For an application of this see the FPE parameter classes.</p>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class RadixConverter
 {
 

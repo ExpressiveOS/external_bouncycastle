@@ -55,8 +55,8 @@ import com.android.internal.org.bouncycastle.asn1.DERTaggedObject;
  *       ELSE version MUST be 1
  * </pre>
  * <p>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SignedData
     extends ASN1Object
 {

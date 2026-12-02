@@ -13,8 +13,8 @@ import com.android.internal.org.bouncycastle.asn1.x509.SubjectPublicKeyInfo;
 
 /**
  * The delta certificate request attribute defined in: https://datatracker.ietf.org/doc/draft-bonnell-lamps-chameleon-certs/
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DeltaCertificateRequestAttributeValue
     implements ASN1Encodable
 {

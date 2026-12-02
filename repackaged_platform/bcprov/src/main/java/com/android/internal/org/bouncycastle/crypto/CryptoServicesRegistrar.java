@@ -23,8 +23,8 @@ import com.android.internal.org.bouncycastle.util.encoders.Hex;
 
 /**
  * Basic registrar class for providing defaults for cryptography services in this module.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class CryptoServicesRegistrar
 {
     private static final Logger LOG = Logger.getLogger(CryptoServicesRegistrar.class.getName());
@@ -500,8 +500,8 @@ public final class CryptoServicesRegistrar
 
     /**
      * Available properties that can be set.
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static final class Property
     {
         /**

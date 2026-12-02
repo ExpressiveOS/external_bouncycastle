@@ -21,9 +21,7 @@ import com.android.internal.org.bouncycastle.crypto.params.DSAPublicKeyParameter
 import com.android.internal.org.bouncycastle.jcajce.provider.asymmetric.util.KeyUtil;
 import com.android.internal.org.bouncycastle.util.Strings;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BCDSAPublicKey
     implements DSAPublicKey
 {

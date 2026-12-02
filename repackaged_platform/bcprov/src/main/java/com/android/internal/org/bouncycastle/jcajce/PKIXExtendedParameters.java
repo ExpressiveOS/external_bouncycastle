@@ -18,8 +18,8 @@ import com.android.internal.org.bouncycastle.asn1.x509.GeneralName;
 
 /**
  * This class extends the PKIXParameters with a validity model parameter.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PKIXExtendedParameters
     implements CertPathParameters
 {
@@ -46,8 +46,8 @@ public class PKIXExtendedParameters
 
     /**
      * Builder for a PKIXExtendedParameters object.
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Builder
     {
         private final PKIXParameters baseParameters;

@@ -14,9 +14,7 @@ import com.android.internal.org.bouncycastle.asn1.ocsp.OCSPResponse;
 import com.android.internal.org.bouncycastle.asn1.ocsp.ResponseBytes;
 import com.android.internal.org.bouncycastle.cert.CertIOException;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class OCSPResp
 {
     public static final int SUCCESSFUL = 0;  // Response has valid confirmations

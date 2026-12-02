@@ -16,9 +16,7 @@ import com.android.org.bouncycastle.math.Primes.STOutput;
 import com.android.org.bouncycastle.util.Arrays;
 import com.android.org.bouncycastle.util.BigIntegers;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PrimesTest extends TestCase
 {
     private static final int ITERATIONS = 10;

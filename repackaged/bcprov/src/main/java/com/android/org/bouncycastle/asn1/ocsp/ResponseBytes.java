@@ -17,8 +17,8 @@ import com.android.org.bouncycastle.asn1.DERSequence;
  *     responseType   OBJECT IDENTIFIER,
  *     response       OCTET STRING }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ResponseBytes
     extends ASN1Object
 {

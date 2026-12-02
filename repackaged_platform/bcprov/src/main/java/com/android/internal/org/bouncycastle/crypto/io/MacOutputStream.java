@@ -6,9 +6,7 @@ import java.io.OutputStream;
 
 import com.android.internal.org.bouncycastle.crypto.Mac;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class MacOutputStream
     extends OutputStream
 {

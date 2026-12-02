@@ -15,8 +15,8 @@ import com.android.internal.org.bouncycastle.util.Memoable;
  * HMAC implementation based on RFC2104
  *
  * H(K XOR opad, H(K XOR ipad, text))
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class HMac
     implements Mac
 {

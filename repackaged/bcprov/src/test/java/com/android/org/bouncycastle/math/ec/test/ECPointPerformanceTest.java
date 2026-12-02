@@ -21,8 +21,8 @@ import com.android.org.bouncycastle.util.Times;
 /**
  * Compares the performance of the the window NAF point multiplication against conventional point
  * multiplication.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ECPointPerformanceTest extends TestCase
 {
     static final int MILLIS_PER_ROUND = 200;

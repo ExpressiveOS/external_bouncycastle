@@ -3,9 +3,7 @@ package com.android.internal.org.bouncycastle.asn1;
 
 import java.io.IOException;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ASN1Util
 {
     static ASN1TaggedObject checkTag(ASN1TaggedObject taggedObject, int tagClass, int tagNo)

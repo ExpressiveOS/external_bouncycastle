@@ -25,8 +25,8 @@ import java.security.MessageDigest;
 /**
  * Implements the BouncyCastle Digest interface using OpenSSL's EVP API. This
  * must be an ExtendedDigest for {@link BcKeyStoreSpi} to be able to use it.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class OpenSSLDigest implements ExtendedDigest {
     private final MessageDigest delegate;
 
@@ -73,44 +73,32 @@ public class OpenSSLDigest implements ExtendedDigest {
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class MD5 extends OpenSSLDigest {
         public MD5() { super("MD5", 64); }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class SHA1 extends OpenSSLDigest {
         public SHA1() { super("SHA-1", 64); }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class SHA224 extends OpenSSLDigest {
         public SHA224() { super("SHA-224", 64); }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class SHA256 extends OpenSSLDigest {
         public SHA256() { super("SHA-256", 64); }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class SHA384 extends OpenSSLDigest {
         public SHA384() { super("SHA-384", 128); }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class SHA512 extends OpenSSLDigest {
         public SHA512() { super("SHA-512", 128); }
     }

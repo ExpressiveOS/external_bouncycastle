@@ -13,8 +13,8 @@ import com.android.org.bouncycastle.util.Longs;
 /**
  * ASN.1 uses an EN locale for its internal formatting. This class finds the nearest equivalent in the
  * current JVM to ensure date formats are always respected.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class LocaleUtil
 {
     private static final Map localeCache = new HashMap();

@@ -5,8 +5,8 @@ import javax.security.auth.Destroyable;
 
 /**
  * Interface describing secret with encapsulation details.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface SecretWithEncapsulation
     extends Destroyable
 {

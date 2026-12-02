@@ -5,9 +5,7 @@ import java.math.BigInteger;
 
 import com.android.org.bouncycastle.util.Pack;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class Nat224
 {
     private static final long M = 0xFFFFFFFFL;

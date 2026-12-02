@@ -15,8 +15,8 @@ import com.android.org.bouncycastle.asn1.ASN1ObjectIdentifier;
  *  PolicyQualifierId ::=
  *       OBJECT IDENTIFIER (id-qt-cps | id-qt-unotice)
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PolicyQualifierId extends ASN1ObjectIdentifier 
 {
    private static final String id_qt = "1.3.6.1.5.5.7.2";

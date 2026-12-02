@@ -14,8 +14,8 @@ import com.android.internal.org.bouncycastle.util.encoders.Hex;
 
 /**
  * Table of the current named curves defined in X.962 EC-DSA.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class X962NamedCurves
 {
     private static X9ECPoint configureBasepoint(ECCurve curve, String encoding)

@@ -3,9 +3,7 @@ package com.android.org.bouncycastle.math.ec;
 
 import java.math.BigInteger;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface ECConstants
 {
     public static final BigInteger ZERO = BigInteger.valueOf(0);

@@ -17,8 +17,8 @@ import com.android.org.bouncycastle.asn1.DERSequence;
  *         signature Signature OPTIONAL
  *     }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class CertificateBase
     extends ASN1Object
 {

@@ -9,8 +9,8 @@ import com.android.internal.org.bouncycastle.asn1.x500.style.BCStyle;
 
 /**
  * A builder class for making X.500 Name objects.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class X500NameBuilder
 {
     private X500NameStyle template;

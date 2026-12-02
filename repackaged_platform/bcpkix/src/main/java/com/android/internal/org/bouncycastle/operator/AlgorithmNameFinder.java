@@ -6,8 +6,8 @@ import com.android.internal.org.bouncycastle.asn1.x509.AlgorithmIdentifier;
 
 /**
  * General finder for converting OIDs and AlgorithmIdentifiers into strings.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface AlgorithmNameFinder
 {
     /**

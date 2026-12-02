@@ -4,9 +4,7 @@ package com.android.internal.org.bouncycastle.jcajce.spec;
 import java.security.PublicKey;
 import java.security.spec.AlgorithmParameterSpec;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class KEMGenerateSpec
     implements AlgorithmParameterSpec
 {

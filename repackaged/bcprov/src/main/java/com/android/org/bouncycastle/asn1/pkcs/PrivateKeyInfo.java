@@ -57,8 +57,8 @@ import com.android.org.bouncycastle.util.BigIntegers;
  *
  *  Attributes ::= SET OF Attribute { { OneAsymmetricKeyAttributes } }
  *  </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PrivateKeyInfo
     extends ASN1Object
 {

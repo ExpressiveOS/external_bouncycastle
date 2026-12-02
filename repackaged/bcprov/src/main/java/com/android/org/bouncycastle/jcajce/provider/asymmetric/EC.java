@@ -22,9 +22,7 @@ import com.android.org.bouncycastle.jcajce.provider.util.AsymmetricAlgorithmProv
 // import org.bouncycastle.util.Properties;
 // END Android-removed: Unsupported algorithms
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class EC
 {
     private static final String PREFIX = "com.android.org.bouncycastle.jcajce.provider.asymmetric" + ".ec.";
@@ -37,9 +35,7 @@ public class EC
         generalEcAttributes.put("SupportedKeyFormats", "PKCS#8|X.509");
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Mappings
         extends AsymmetricAlgorithmProvider
     {

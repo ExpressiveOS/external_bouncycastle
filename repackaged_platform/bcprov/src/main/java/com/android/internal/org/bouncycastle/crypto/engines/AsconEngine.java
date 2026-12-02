@@ -21,14 +21,12 @@ import com.android.internal.org.bouncycastle.util.Pack;
  * <p>
  * ASCON AEAD v1.2 with reference to C Reference Impl from: https://github.com/ascon/ascon-c
  * </p>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class AsconEngine
     implements AEADCipher
 {
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public enum AsconParameters
     {
         ascon80pq,

@@ -34,8 +34,8 @@ import com.android.internal.org.bouncycastle.util.Exceptions;
 
 /**
  * Holding class for a PKCS#10 certification request.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PKCS10CertificationRequest
 {
     private static Attribute[] EMPTY_ARRAY = new Attribute[0];

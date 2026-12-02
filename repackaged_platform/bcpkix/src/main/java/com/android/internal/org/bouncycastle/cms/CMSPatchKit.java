@@ -10,8 +10,8 @@ import com.android.internal.org.bouncycastle.asn1.x509.AlgorithmIdentifier;
 /**
  * Toolkit methods for dealing with common errors in CMS
  * classes.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class CMSPatchKit
 {
     /**

@@ -6,9 +6,7 @@ import java.io.IOException;
 import com.android.internal.org.bouncycastle.util.Arrays;
 import com.android.internal.org.bouncycastle.util.Strings;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ASN1VideotexString
     extends ASN1Primitive
     implements ASN1String

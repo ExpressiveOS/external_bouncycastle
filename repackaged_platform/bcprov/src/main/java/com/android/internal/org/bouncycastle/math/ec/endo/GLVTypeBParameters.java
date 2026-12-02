@@ -3,9 +3,7 @@ package com.android.internal.org.bouncycastle.math.ec.endo;
 
 import java.math.BigInteger;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class GLVTypeBParameters
 {
     protected final BigInteger beta, lambda;

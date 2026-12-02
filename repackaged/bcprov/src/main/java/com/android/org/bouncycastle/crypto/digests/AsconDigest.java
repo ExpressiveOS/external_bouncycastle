@@ -13,15 +13,11 @@ import com.android.org.bouncycastle.crypto.OutputLengthException;
  * <p>
  * ASCON v1.2 Digest with reference to C Reference Impl from: https://github.com/ascon/ascon-c .
  */
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class AsconDigest
     implements ExtendedDigest
 {
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public enum AsconParameters
     {
         AsconHash,

@@ -39,9 +39,7 @@ import com.android.internal.org.bouncycastle.crypto.digests.*;
 // import org.bouncycastle.crypto.digests.SM3Digest;
 import com.android.internal.org.bouncycastle.operator.OperatorCreationException;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BcDefaultDigestProvider
     implements BcDigestProvider
 {

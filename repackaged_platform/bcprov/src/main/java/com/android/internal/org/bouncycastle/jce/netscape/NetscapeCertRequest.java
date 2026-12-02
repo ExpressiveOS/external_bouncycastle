@@ -42,9 +42,9 @@ import com.android.internal.org.bouncycastle.asn1.x509.SubjectPublicKeyInfo;
  * </pre>
  *
  * PublicKey's encoded-format has to be X.509.
- * @hide This class is not part of the Android public SDK API
  *
  **/
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class NetscapeCertRequest
     extends ASN1Object
 {

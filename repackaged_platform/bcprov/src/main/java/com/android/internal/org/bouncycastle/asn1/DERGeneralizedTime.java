@@ -22,8 +22,8 @@ import com.android.internal.org.bouncycastle.util.Strings;
  * shall omit all trailing zeros; if the elements correspond to 0,
  * they shall be wholly omitted, and the decimal point element also
  * shall be omitted.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DERGeneralizedTime
     extends ASN1GeneralizedTime
 {

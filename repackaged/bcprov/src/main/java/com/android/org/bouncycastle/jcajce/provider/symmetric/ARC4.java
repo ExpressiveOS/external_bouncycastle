@@ -10,18 +10,14 @@ import com.android.org.bouncycastle.jcajce.provider.symmetric.util.BaseStreamCip
 import com.android.org.bouncycastle.jcajce.provider.symmetric.util.PBESecretKeyFactory;
 import com.android.org.bouncycastle.jcajce.provider.util.AlgorithmProvider;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class ARC4
 {
     private ARC4()
     {
     }
     
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Base
         extends BaseStreamCipher
     {
@@ -31,9 +27,7 @@ public final class ARC4
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class KeyGen
         extends BaseKeyGenerator
     {
@@ -47,8 +41,8 @@ public final class ARC4
 
     /**
      * PBEWithSHAAnd128BitRC4
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     static public class PBEWithSHAAnd128BitKeyFactory
         extends PBESecretKeyFactory
     {
@@ -60,8 +54,8 @@ public final class ARC4
 
     /**
      * PBEWithSHAAnd40BitRC4
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     static public class PBEWithSHAAnd40BitKeyFactory
         extends PBESecretKeyFactory
     {
@@ -74,8 +68,8 @@ public final class ARC4
 
     /**
      * PBEWithSHAAnd128BitRC4
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     static public class PBEWithSHAAnd128Bit
         extends BaseStreamCipher
     {
@@ -87,8 +81,8 @@ public final class ARC4
 
     /**
      * PBEWithSHAAnd40BitRC4
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     static public class PBEWithSHAAnd40Bit
         extends BaseStreamCipher
     {
@@ -98,9 +92,7 @@ public final class ARC4
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Mappings
         extends AlgorithmProvider
     {

@@ -10,8 +10,8 @@ import com.android.internal.org.bouncycastle.asn1.ASN1Sequence;
  *         ciphertext SymmetricCiphertext
  *     }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class EncryptedData
 {
     private EncryptedData(ASN1Sequence seq)

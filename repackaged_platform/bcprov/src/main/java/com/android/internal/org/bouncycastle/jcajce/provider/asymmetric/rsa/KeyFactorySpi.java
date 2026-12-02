@@ -31,9 +31,7 @@ import com.android.internal.org.bouncycastle.jcajce.provider.asymmetric.util.Ext
 // import org.bouncycastle.jce.spec.OpenSSHPrivateKeySpec;
 // import org.bouncycastle.jce.spec.OpenSSHPublicKeySpec;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class KeyFactorySpi
     extends BaseKeyFactorySpi
 {

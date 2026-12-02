@@ -6,8 +6,8 @@ import java.util.NoSuchElementException;
 
 /**
  * General array utilities.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Arrays
 {
     private Arrays()
@@ -1148,8 +1148,8 @@ public final class Arrays
 
     /**
      * Iterator backed by a specific array.
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Iterator<T>
         implements java.util.Iterator<T>
     {

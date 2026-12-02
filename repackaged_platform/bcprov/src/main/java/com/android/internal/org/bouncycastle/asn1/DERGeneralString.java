@@ -7,8 +7,8 @@ package com.android.internal.org.bouncycastle.asn1;
  * This is an 8-bit encoded ISO 646 (ASCII) character set
  * with optional escapes to other character sets.
  * </p>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DERGeneralString 
     extends ASN1GeneralString
 {

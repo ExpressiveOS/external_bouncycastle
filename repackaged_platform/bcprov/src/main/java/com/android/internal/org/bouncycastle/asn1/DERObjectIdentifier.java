@@ -7,8 +7,8 @@ import java.nio.charset.StandardCharsets;
 /**
  *
  * @deprecated Use ASN1ObjectIdentifier instead of this,
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DERObjectIdentifier
     extends ASN1ObjectIdentifier
 {

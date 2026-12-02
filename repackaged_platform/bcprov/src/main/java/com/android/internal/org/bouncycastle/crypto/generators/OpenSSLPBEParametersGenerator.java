@@ -17,8 +17,8 @@ import com.android.internal.org.bouncycastle.crypto.digests.AndroidDigestFactory
  * iteration count of 1. The default digest was changed to SHA-256 with OpenSSL 1.1.0. This
  * implementation still defaults to MD5, but the digest can now be set.
  * <p>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class OpenSSLPBEParametersGenerator
     extends PBEParametersGenerator
 {

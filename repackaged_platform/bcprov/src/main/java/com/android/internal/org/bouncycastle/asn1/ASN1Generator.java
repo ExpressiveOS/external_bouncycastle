@@ -5,8 +5,8 @@ import java.io.OutputStream;
 
 /**
  * Basic class for streaming generators.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ASN1Generator
 {
     // TODO This is problematic if we want an isolating buffer for all ASN.1 writes

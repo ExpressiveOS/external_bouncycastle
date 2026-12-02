@@ -10,8 +10,8 @@ import com.android.internal.org.bouncycastle.asn1.cms.CMSObjectIdentifiers;
 
 /**
  * a class representing null or absent content.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class CMSAbsentContent
     implements CMSTypedData, CMSReadable
 {

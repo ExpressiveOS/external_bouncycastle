@@ -7,9 +7,7 @@ import com.android.internal.org.bouncycastle.math.ec.ECCurve;
 import com.android.internal.org.bouncycastle.math.ec.ECPointMap;
 import com.android.internal.org.bouncycastle.math.ec.ScaleXPointMap;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class GLVTypeBEndomorphism implements GLVEndomorphism
 {
     protected final GLVTypeBParameters parameters;

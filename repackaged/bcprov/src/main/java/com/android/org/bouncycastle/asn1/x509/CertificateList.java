@@ -26,8 +26,8 @@ import com.android.org.bouncycastle.asn1.x500.X500Name;
  *      signatureAlgorithm   AlgorithmIdentifier,
  *      signatureValue       BIT STRING  }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class CertificateList
     extends ASN1Object
 {

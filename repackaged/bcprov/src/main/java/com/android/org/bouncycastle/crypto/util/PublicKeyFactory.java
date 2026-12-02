@@ -72,8 +72,8 @@ import com.android.org.bouncycastle.util.Arrays;
 /**
  * Factory to create asymmetric public key parameters for asymmetric ciphers from range of
  * ASN.1 encoded SubjectPublicKeyInfo objects.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PublicKeyFactory
 {
     private static Map converters = new HashMap();

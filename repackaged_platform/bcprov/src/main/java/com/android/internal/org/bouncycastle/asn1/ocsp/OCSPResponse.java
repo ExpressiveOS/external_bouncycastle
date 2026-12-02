@@ -18,9 +18,9 @@ import com.android.internal.org.bouncycastle.asn1.DERTaggedObject;
  * </pre>
  * @see OCSPResponseStatus
  * @see ResponseBytes
- * @hide This class is not part of the Android public SDK API
  */
 
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class OCSPResponse
     extends ASN1Object
 {

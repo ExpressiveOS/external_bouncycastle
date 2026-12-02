@@ -13,8 +13,8 @@ import com.android.org.bouncycastle.util.BigIntegers;
  * <pre>
  * CRLNumber::= INTEGER(0..MAX)
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class CRLNumber
     extends ASN1Object
 {

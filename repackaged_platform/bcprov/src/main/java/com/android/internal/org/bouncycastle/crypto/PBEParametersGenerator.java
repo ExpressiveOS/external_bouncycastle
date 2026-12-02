@@ -5,8 +5,8 @@ import com.android.internal.org.bouncycastle.util.Strings;
 
 /**
  * super class for all Password Based Encryption (PBE) parameter generator classes.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class PBEParametersGenerator
 {
     protected byte[]  password;

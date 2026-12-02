@@ -16,8 +16,8 @@ import com.android.internal.org.bouncycastle.asn1.x509.SubjectPublicKeyInfo;
 
 /**
  * A composite key class.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class CompositePublicKey
     implements PublicKey
 {

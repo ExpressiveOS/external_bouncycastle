@@ -8,8 +8,8 @@ import com.android.internal.org.bouncycastle.asn1.ASN1Primitive;
  * <pre>
  *     SEQUENCE SIZE(3..MAX) OF TwoDLocation
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PolygonalRegion
     extends ASN1Object
 {

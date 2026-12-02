@@ -27,9 +27,7 @@ import com.android.internal.org.bouncycastle.jcajce.provider.asymmetric.util.Key
 import com.android.internal.org.bouncycastle.jcajce.spec.DHDomainParameterSpec;
 import com.android.internal.org.bouncycastle.jcajce.spec.DHExtendedPublicKeySpec;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BCDHPublicKey
     implements DHPublicKey
 {

@@ -9,8 +9,8 @@ import com.android.internal.org.bouncycastle.util.Strings;
 /**
  * ASN.1 T61String (also the teletex string), try not to use this if you don't need to. The standard support the encoding for
  * this has been withdrawn.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ASN1T61String
     extends ASN1Primitive
     implements ASN1String

@@ -3,9 +3,7 @@ package com.android.org.bouncycastle.asn1.gm;
 
 import com.android.org.bouncycastle.asn1.ASN1ObjectIdentifier;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface GMObjectIdentifiers
 {
     //1.2.156.10197: Chinese Cryptography Standardization Technology Committee (CCSTC)

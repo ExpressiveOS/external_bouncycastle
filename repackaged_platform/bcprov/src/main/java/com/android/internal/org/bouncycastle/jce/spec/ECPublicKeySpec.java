@@ -5,8 +5,8 @@ import com.android.internal.org.bouncycastle.math.ec.ECPoint;
 
 /**
  * Elliptic Curve public key specification
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ECPublicKeySpec
     extends ECKeySpec
 {

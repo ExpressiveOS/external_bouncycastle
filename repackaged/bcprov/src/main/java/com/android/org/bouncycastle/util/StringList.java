@@ -3,8 +3,8 @@ package com.android.org.bouncycastle.util;
 
 /**
  * An interface defining a list of strings.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface StringList
     extends Iterable<String>
 {

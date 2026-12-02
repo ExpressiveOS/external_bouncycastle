@@ -28,8 +28,8 @@ import com.android.internal.org.bouncycastle.util.Encodable;
 
 /**
  * Holding class for an X.509 AttributeCertificate structure.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class X509AttributeCertificateHolder
     implements Encodable, Serializable
 {

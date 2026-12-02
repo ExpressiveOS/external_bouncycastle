@@ -14,9 +14,9 @@ import com.android.org.bouncycastle.util.Pack;
  * <p>
  * ISAP Hash v2 with reference to C Reference Impl from: https://github.com/isap-lwc/isap-code-package
  * </p>
- * @hide This class is not part of the Android public SDK API
  */
 
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ISAPDigest
     implements Digest
 {

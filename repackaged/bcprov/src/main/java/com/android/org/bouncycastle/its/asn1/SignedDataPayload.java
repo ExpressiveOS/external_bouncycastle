@@ -14,8 +14,8 @@ import com.android.org.bouncycastle.asn1.DERSequence;
  *         ...
  *     }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SignedDataPayload
     extends ASN1Object
 {

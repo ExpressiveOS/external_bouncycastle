@@ -15,6 +15,7 @@
 //
 
 package {
+    default_team: "trendy_team_java_core_libraries",
     default_visibility: ["//visibility:private"],
     default_applicable_licenses: ["external_bouncycastle_license"],
 }
@@ -101,7 +102,10 @@ java_library {
 
     srcs: [":bouncycastle_java_files"],
 
-    libs: ["unsupportedappusage"],
+    libs: [
+        "framework-annotations-lib",
+        "unsupportedappusage",
+    ],
 
     optimize: {
         enabled: true,
@@ -125,7 +129,10 @@ java_library_static {
     srcs: [
         "repackaged/bcprov/src/test/java/**/*.java",
     ],
-    libs: ["bouncycastle"],
+    libs: [
+        "bouncycastle",
+        "framework-annotations-lib",
+    ],
     static_libs: [
         "junit",
         "platform-test-annotations",
@@ -155,6 +162,9 @@ java_library {
         "repackaged_platform/bcpkix/src/main/java/**/*.java",
         "repackaged_platform/bcprov/src/main/java/**/*.java",
     ],
+    libs: [
+        "framework-annotations-lib",
+    ],
 }
 
 unbundled_visibility = [
@@ -165,6 +175,7 @@ unbundled_visibility = [
     "//cts/tests/libcore/okhttp",
     "//cts/tests/security",
     "//cts/tests/tests/keystore",
+    "//cts/tests/devicepolicy",
     "//external/android-key-attestation",
     "//external/conscrypt",
     "//external/okhttp",
@@ -188,9 +199,12 @@ unbundled_visibility = [
     "//packages/modules/Virtualization/tests/vm_attestation",
     "//packages/modules/Wifi/service",
     "//packages/modules/Wifi/service/tests/wifitests",
+    "//prebuilts/sdk/current/androidx/m2repository/androidx/appfunctions/appfunctions-testing:__subpackages__",
+    "//prebuilts/sdk/current/androidx/m2repository/androidx/car/app/app-testing:__subpackages__",
     "//libcore",
     "//system/extras/verity",
     "//system/security/identity/util",
+    "//test/sts/tests/hostside/test-apps/CVE-2025-48651",
     "//tools/apksig",
     "//tools/security/remote_provisioning/attestation_testing",
     "//vendor:__subpackages__",

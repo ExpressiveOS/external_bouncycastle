@@ -6,9 +6,7 @@ import java.util.Enumeration;
 
 import junit.framework.TestResult;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PrintTestResult
 {
     public static void printResult(TestResult result)

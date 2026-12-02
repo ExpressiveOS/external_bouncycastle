@@ -4,9 +4,7 @@ package com.android.org.bouncycastle.jcajce;
 import java.security.cert.CertPathValidatorException;
 import java.security.cert.Certificate;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface PKIXCertRevocationChecker
 {
     void setParameter(String name, Object value);

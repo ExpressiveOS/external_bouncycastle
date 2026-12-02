@@ -9,8 +9,8 @@ import com.android.org.bouncycastle.crypto.AlphabetMapper;
 /**
  * A basic alphabet mapper that just creates a mapper based on the
  * passed in array of characters.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BasicAlphabetMapper
     implements AlphabetMapper
 {

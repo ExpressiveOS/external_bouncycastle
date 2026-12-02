@@ -3,9 +3,7 @@ package com.android.org.bouncycastle.math.ec.endo;
 
 import java.math.BigInteger;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ScalarSplitParameters
 {
     private static void checkVector(BigInteger[] v, String name)

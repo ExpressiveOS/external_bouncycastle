@@ -15,18 +15,14 @@ import com.android.org.bouncycastle.jcajce.provider.symmetric.util.BaseKeyGenera
 import com.android.org.bouncycastle.jcajce.provider.symmetric.util.IvAlgorithmParameters;
 import com.android.org.bouncycastle.jcajce.provider.util.AlgorithmProvider;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Blowfish
 {
     private Blowfish()
     {
     }
     
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class ECB
         extends BaseBlockCipher
     {
@@ -36,9 +32,7 @@ public final class Blowfish
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class CBC
         extends BaseBlockCipher
     {
@@ -61,9 +55,7 @@ public final class Blowfish
     */
     // END Android-removed: Unsupported algorithms
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class KeyGen
         extends BaseKeyGenerator
     {
@@ -73,9 +65,7 @@ public final class Blowfish
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class AlgParams
         extends IvAlgorithmParameters
     {
@@ -85,9 +75,7 @@ public final class Blowfish
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Mappings
         extends AlgorithmProvider
     {

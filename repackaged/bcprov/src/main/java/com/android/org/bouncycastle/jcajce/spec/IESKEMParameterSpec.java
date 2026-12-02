@@ -7,8 +7,8 @@ import com.android.org.bouncycastle.util.Arrays;
 
 /**
  * Parameter spec for an integrated encryptor KEM, as in IEEE_Std_1609_2
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class IESKEMParameterSpec
     implements AlgorithmParameterSpec
 {

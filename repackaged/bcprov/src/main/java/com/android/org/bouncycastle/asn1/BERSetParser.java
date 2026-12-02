@@ -7,8 +7,8 @@ import java.io.IOException;
  * Parser for indefinite-length SETs.
  * 
  * @deprecated Check for 'ASN1SetParser' instead 
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BERSetParser
     implements ASN1SetParser
 {

@@ -10,9 +10,7 @@ import com.android.internal.org.bouncycastle.util.Integers;
  * computation and modular inversion" by Daniel J. Bernstein and Bo-Yin Yang.
  */
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class Mod
 {
     private static final int M30 = 0x3FFFFFFF;

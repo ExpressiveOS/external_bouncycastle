@@ -19,9 +19,7 @@ import com.android.internal.org.bouncycastle.asn1.pkcs.PKCSObjectIdentifiers;
 // import org.bouncycastle.asn1.misc.MiscObjectIdentifiers;
 // import org.bouncycastle.asn1.x509.AlgorithmIdentifier;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class MessageDigestUtils
 {
     private static Map<ASN1ObjectIdentifier, String> digestOidMap = new HashMap<ASN1ObjectIdentifier, String>();

@@ -17,8 +17,8 @@ import java.util.StringTokenizer;
  * Utility method for accessing properties values - properties can be set in java.security,
  * thread local, and system properties. They are checked for in the same order with
  * checking stopped as soon as a value is found.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class Properties
 {
     /**

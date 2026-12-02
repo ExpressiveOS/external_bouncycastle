@@ -6,13 +6,11 @@ import com.android.internal.org.bouncycastle.jcajce.provider.util.AsymmetricAlgo
 
 /**
  * For some reason the class path project thinks that such a KeyFactory will exist.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class X509
 {
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Mappings
         extends AsymmetricAlgorithmProvider
     {

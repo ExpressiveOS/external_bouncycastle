@@ -11,8 +11,8 @@ import com.android.internal.org.bouncycastle.util.Arrays;
  * <p>
  * Note: this class will not close the underlying stream.
  * </p>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class MacCaptureStream
     extends OutputStream
 {

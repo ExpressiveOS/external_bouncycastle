@@ -9,8 +9,8 @@ import javax.crypto.Mac;
 
 /**
  * Utility class for creating OutputStreams from different JCA/JCE operators.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class OutputStreamFactory
 {
     /**

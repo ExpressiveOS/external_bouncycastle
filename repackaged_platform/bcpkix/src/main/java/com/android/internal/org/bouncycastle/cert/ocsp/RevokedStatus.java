@@ -9,8 +9,8 @@ import com.android.internal.org.bouncycastle.asn1.x509.CRLReason;
 
 /**
  * wrapper for the RevokedInfo object
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class RevokedStatus
     implements CertificateStatus
 {

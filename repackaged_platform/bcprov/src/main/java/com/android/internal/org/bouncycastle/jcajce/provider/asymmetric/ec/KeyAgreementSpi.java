@@ -53,8 +53,8 @@ import com.android.internal.org.bouncycastle.util.Arrays;
  * both the simple one, and the simple one with cofactors are supported.
  * <p>
  * Also, MQV key agreement per SEC-1
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class KeyAgreementSpi
     extends BaseAgreementSpi
 {
@@ -348,9 +348,7 @@ public class KeyAgreementSpi
         return Arrays.clone(result);
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class DH
         extends KeyAgreementSpi
     {

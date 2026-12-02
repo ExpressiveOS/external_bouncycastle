@@ -23,8 +23,8 @@ import com.android.internal.org.bouncycastle.asn1.x509.GeneralNames;
  *         cACerts       [1] GeneralNames OPTIONAL,    -- CA certificates for PQC cert (one of more locations)
  * }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class LinkedCertificate
     extends ASN1Object
 {

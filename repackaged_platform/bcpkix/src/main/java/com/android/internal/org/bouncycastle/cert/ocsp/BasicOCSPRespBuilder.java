@@ -29,8 +29,8 @@ import com.android.internal.org.bouncycastle.operator.DigestCalculator;
 
 /**
  * Generator for basic OCSP response objects.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BasicOCSPRespBuilder
 {
     private List            list = new ArrayList();

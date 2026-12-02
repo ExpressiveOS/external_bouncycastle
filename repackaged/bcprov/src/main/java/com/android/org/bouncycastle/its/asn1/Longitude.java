@@ -14,8 +14,8 @@ import com.android.org.bouncycastle.asn1.ASN1Primitive;
  *         unknown (1800000001)
  *     }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class Longitude
     extends ASN1Object
 {

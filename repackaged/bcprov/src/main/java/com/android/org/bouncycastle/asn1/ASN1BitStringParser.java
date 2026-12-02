@@ -6,8 +6,8 @@ import java.io.InputStream;
 
 /**
  * A basic parser for a BIT STRING object
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface ASN1BitStringParser
     extends ASN1Encodable, InMemoryRepresentable
 {

@@ -5,8 +5,8 @@ import java.io.IOException;
 
 /**
  * General IOException thrown in the cert package and its sub-packages.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PKCSIOException
     extends IOException
 {

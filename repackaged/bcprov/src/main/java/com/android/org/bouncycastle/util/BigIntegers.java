@@ -14,8 +14,8 @@ import com.android.org.bouncycastle.math.raw.Nat;
 
 /**
  * BigInteger utilities.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class BigIntegers
 {
     public static final BigInteger ZERO = BigInteger.valueOf(0);
@@ -372,9 +372,7 @@ public final class BigIntegers
         return rv;
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Cache
     {
         private final Map<BigInteger, Boolean> values = new WeakHashMap<BigInteger, Boolean>();

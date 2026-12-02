@@ -22,15 +22,15 @@ import com.android.org.bouncycastle.util.Selector;
  * lists.
  * 
  * @see com.android.org.bouncycastle.util.Selector
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PKIXCRLStoreSelector<T extends CRL>
     implements Selector<T>
 {
     /**
      * Builder for a PKIXCRLStoreSelector.
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Builder
     {
         private final CRLSelector baseSelector;

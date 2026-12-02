@@ -15,15 +15,15 @@ import com.android.internal.org.bouncycastle.util.Selector;
  * This class is a Selector implementation for certificates.
  * 
  * @see com.android.internal.org.bouncycastle.util.Selector
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PKIXCertStoreSelector<T extends Certificate>
     implements Selector<T>
 {
     /**
      * Builder for a PKIXCertStoreSelector.
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Builder
     {
         private final CertSelector baseSelector;

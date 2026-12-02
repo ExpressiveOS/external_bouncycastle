@@ -77,8 +77,8 @@ import com.android.org.bouncycastle.util.Strings;
  * most preferred).
  * <p>Note: JCE algorithm names should be upper-case only so the case insensitive
  * test for getInstance works.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class BouncyCastleProvider extends Provider
     implements ConfigurableProvider
 {
@@ -291,6 +291,7 @@ public final class BouncyCastleProvider extends Provider
         // put("Alg.Alias.CertStore.X509LDAP", "LDAP");
         // getService("SecureRandom", "DEFAULT");  // prime for new SecureRandom() on 1.8 JVMs.
         // END Android-removed: Unsupported algorithms
+
     }
 
     // BEGIN Android-removed: Prefer the libcore version

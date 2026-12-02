@@ -3,8 +3,8 @@ package com.android.org.bouncycastle.crypto.util;
 
 /**
  * @deprecated use org.bouncycastle.util.pack
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class Pack
 {
     public static int bigEndianToInt(byte[] bs, int off)

@@ -13,8 +13,8 @@ import com.android.internal.org.bouncycastle.asn1.DERSequence;
  *         encKey EncryptedDataEncryptionKey
  *     }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PKRecipientInfo
     extends ASN1Object
 {

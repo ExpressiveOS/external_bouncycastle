@@ -12,8 +12,8 @@ import com.android.internal.org.bouncycastle.util.Strings;
  * This is an 8-bit encoded ISO 646 (ASCII) character set
  * with optional escapes to other character sets.
  * </p>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ASN1GeneralString 
     extends ASN1Primitive
     implements ASN1String

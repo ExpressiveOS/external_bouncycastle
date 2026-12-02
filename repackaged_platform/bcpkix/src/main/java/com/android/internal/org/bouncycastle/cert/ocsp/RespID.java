@@ -14,8 +14,8 @@ import com.android.internal.org.bouncycastle.operator.DigestCalculator;
 
 /**
  * Carrier for a ResponderID.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class RespID
 {
     public static final AlgorithmIdentifier HASH_SHA1 = new AlgorithmIdentifier(OIWObjectIdentifiers.idSHA1, DERNull.INSTANCE);

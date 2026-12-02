@@ -3,8 +3,8 @@ package com.android.org.bouncycastle.asn1;
 
 /**
  * Class representing the DER-type External
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DERExternal
     extends ASN1External
 {

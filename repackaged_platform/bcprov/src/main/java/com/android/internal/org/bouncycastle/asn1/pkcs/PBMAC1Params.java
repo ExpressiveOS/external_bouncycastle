@@ -20,8 +20,8 @@ import com.android.internal.org.bouncycastle.asn1.x509.AlgorithmIdentifier;
  *     keyDerivationFunc AlgorithmIdentifier {{PBMAC1-KDFs}},
  *     messageAuthScheme AlgorithmIdentifier {{PBMAC1-MACs}} }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PBMAC1Params
     extends ASN1Object
     implements PKCSObjectIdentifiers

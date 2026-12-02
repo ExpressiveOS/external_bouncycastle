@@ -3,9 +3,7 @@ package com.android.org.bouncycastle.crypto.digests;
 
 import com.android.org.bouncycastle.util.Arrays;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class XofUtils
 {
     public static byte[] leftEncode(long strLen)

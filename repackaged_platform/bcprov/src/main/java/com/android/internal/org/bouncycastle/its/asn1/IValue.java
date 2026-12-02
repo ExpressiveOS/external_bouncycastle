@@ -14,8 +14,8 @@ import com.android.internal.org.bouncycastle.util.BigIntegers;
  *
  *     IValue ::= Uint16
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class IValue
     extends ASN1Object
 {

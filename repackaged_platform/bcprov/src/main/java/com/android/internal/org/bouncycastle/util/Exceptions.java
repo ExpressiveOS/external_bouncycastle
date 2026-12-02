@@ -3,9 +3,7 @@ package com.android.internal.org.bouncycastle.util;
 
 import java.io.IOException;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class Exceptions
 {
     public static IllegalArgumentException illegalArgumentException(String message, Throwable cause)

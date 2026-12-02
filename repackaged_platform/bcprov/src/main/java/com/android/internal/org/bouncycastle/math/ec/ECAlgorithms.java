@@ -10,9 +10,7 @@ import com.android.internal.org.bouncycastle.math.field.FiniteField;
 import com.android.internal.org.bouncycastle.math.field.PolynomialExtensionField;
 import com.android.internal.org.bouncycastle.math.raw.Nat;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ECAlgorithms
 {
     public static boolean isF2mCurve(ECCurve c)

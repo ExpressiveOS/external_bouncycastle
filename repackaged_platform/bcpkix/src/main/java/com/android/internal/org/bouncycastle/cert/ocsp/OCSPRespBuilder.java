@@ -13,8 +13,8 @@ import com.android.internal.org.bouncycastle.asn1.ocsp.ResponseBytes;
 /**
  * base generator for an OCSP response - at the moment this only supports the
  * generation of responses containing BasicOCSP responses.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class OCSPRespBuilder
 {
     public static final int SUCCESSFUL = 0;  // Response has valid confirmations

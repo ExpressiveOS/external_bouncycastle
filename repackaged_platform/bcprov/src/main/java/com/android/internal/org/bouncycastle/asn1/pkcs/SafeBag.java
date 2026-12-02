@@ -12,9 +12,7 @@ import com.android.internal.org.bouncycastle.asn1.ASN1TaggedObject;
 import com.android.internal.org.bouncycastle.asn1.DLSequence;
 import com.android.internal.org.bouncycastle.asn1.DLTaggedObject;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SafeBag
     extends ASN1Object
 {

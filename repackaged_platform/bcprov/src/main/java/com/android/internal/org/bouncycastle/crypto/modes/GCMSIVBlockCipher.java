@@ -30,8 +30,8 @@ import com.android.internal.org.bouncycastle.util.Pack;
  * which would use multiple arrays to store the data. In addition, a new <b>doOutput</b> method would be required (similar
  * to that in <b>XOF</b> digests), which would allow the data to be output over multiple calls. Alternatively an extended
  * form of <b>ByteArrayInputStream</b> could be used to deliver the data.</p>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class GCMSIVBlockCipher
          implements AEADBlockCipher
 {

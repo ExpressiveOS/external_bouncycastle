@@ -35,9 +35,7 @@ import com.android.org.bouncycastle.jce.spec.ECPublicKeySpec;
 // import org.bouncycastle.jce.spec.OpenSSHPrivateKeySpec;
 // import org.bouncycastle.jce.spec.OpenSSHPublicKeySpec;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class KeyFactorySpi
     extends BaseKeyFactorySpi
     implements AsymmetricKeyInfoConverter
@@ -331,9 +329,7 @@ public class KeyFactorySpi
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class EC
         extends KeyFactorySpi
     {
@@ -343,9 +339,7 @@ public class KeyFactorySpi
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class ECDSA
         extends KeyFactorySpi
     {
@@ -377,9 +371,7 @@ public class KeyFactorySpi
     */
     // END Android-removed: Unsupported algorithm
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class ECDH
         extends KeyFactorySpi
     {
@@ -389,9 +381,7 @@ public class KeyFactorySpi
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class ECDHC
         extends KeyFactorySpi
     {
@@ -401,9 +391,7 @@ public class KeyFactorySpi
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class ECMQV
         extends KeyFactorySpi
     {

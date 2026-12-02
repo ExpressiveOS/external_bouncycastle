@@ -11,9 +11,7 @@ import com.android.org.bouncycastle.jcajce.provider.symmetric.util.BaseKeyGenera
 import com.android.org.bouncycastle.jcajce.provider.symmetric.util.BaseMac;
 import com.android.org.bouncycastle.jcajce.provider.symmetric.util.PBESecretKeyFactory;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SHA256
 {
     private SHA256()
@@ -21,9 +19,7 @@ public class SHA256
 
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     static public class Digest
         extends BCMessageDigest
         implements Cloneable
@@ -43,9 +39,7 @@ public class SHA256
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class HashMac
         extends BaseMac
     {
@@ -73,8 +67,8 @@ public class SHA256
 
     /**
      * HMACSHA256
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class KeyGenerator
         extends BaseKeyGenerator
     {
@@ -84,9 +78,7 @@ public class SHA256
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Mappings
         extends DigestAlgorithmProvider
     {

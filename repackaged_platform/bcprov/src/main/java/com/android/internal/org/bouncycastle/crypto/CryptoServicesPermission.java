@@ -7,8 +7,8 @@ import java.util.Set;
 
 /**
  * Permissions that need to be configured if a SecurityManager is used.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class CryptoServicesPermission
     extends Permission
 {

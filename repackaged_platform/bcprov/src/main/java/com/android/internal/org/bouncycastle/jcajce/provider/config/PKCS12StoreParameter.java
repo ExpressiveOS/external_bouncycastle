@@ -7,8 +7,8 @@ import java.security.KeyStore.ProtectionParameter;
 
 /**
  * @deprecated use org.bouncycastle.jcajce.PKCS12StoreParameter
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PKCS12StoreParameter
     extends com.android.internal.org.bouncycastle.jcajce.PKCS12StoreParameter
 {

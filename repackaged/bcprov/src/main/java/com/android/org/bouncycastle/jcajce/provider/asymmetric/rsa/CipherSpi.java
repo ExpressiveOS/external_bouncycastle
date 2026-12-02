@@ -42,9 +42,7 @@ import com.android.org.bouncycastle.jcajce.util.DefaultJcaJceHelper;
 import com.android.org.bouncycastle.jcajce.util.JcaJceHelper;
 import com.android.org.bouncycastle.util.Strings;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class CipherSpi
     extends BaseCipherSpi
 {
@@ -574,9 +572,9 @@ public class CipherSpi
 
     /**
      * classes that inherit from us.
-     * @hide This class is not part of the Android public SDK API
      */
 
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     static public class NoPadding
         extends CipherSpi
     {

@@ -12,9 +12,7 @@ import java.security.SecureRandom;
 import com.android.org.bouncycastle.jcajce.util.DefaultJcaJceHelper;
 import com.android.org.bouncycastle.jcajce.util.JcaJceHelper;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class BaseAlgorithmParameterGenerator
     extends AlgorithmParameterGeneratorSpi
 {

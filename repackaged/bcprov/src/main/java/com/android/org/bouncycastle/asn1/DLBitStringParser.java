@@ -8,8 +8,8 @@ import java.io.InputStream;
  * Parser for a DL encoded BIT STRING.
  * 
  * @deprecated Check for 'ASN1BitStringParser' instead 
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DLBitStringParser
     implements ASN1BitStringParser
 {

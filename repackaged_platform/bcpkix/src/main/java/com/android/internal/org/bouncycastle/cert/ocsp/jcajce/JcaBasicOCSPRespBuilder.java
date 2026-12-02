@@ -10,9 +10,7 @@ import com.android.internal.org.bouncycastle.cert.ocsp.BasicOCSPRespBuilder;
 import com.android.internal.org.bouncycastle.cert.ocsp.OCSPException;
 import com.android.internal.org.bouncycastle.operator.DigestCalculator;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class JcaBasicOCSPRespBuilder
     extends BasicOCSPRespBuilder
 {

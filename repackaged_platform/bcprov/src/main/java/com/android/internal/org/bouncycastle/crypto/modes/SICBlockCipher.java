@@ -13,8 +13,8 @@ import com.android.internal.org.bouncycastle.util.Pack;
 /**
  * Implements the Segmented Integer Counter (SIC) mode on top of a simple
  * block cipher. This mode is also known as CTR mode.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SICBlockCipher
     extends StreamBlockCipher
     implements CTRModeCipher

@@ -13,8 +13,8 @@ import com.android.internal.org.bouncycastle.util.encoders.UTF8;
 
 /**
  * String utilities.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Strings
 {
     private static String LINE_SEPARATOR;

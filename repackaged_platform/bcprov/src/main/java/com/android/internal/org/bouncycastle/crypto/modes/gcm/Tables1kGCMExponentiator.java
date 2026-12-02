@@ -4,9 +4,7 @@ package com.android.internal.org.bouncycastle.crypto.modes.gcm;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class Tables1kGCMExponentiator
     implements GCMExponentiator
 {

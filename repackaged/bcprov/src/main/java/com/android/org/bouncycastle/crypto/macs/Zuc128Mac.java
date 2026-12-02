@@ -8,8 +8,8 @@ import com.android.org.bouncycastle.crypto.engines.Zuc128CoreEngine;
 /**
  * Zuc128 Mac implementation.
  * Based on https://www.qtc.jp/3GPP/Specs/eea3eia3specificationv16.pdf
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Zuc128Mac
     implements Mac
 {

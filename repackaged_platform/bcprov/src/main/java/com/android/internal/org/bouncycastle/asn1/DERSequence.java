@@ -8,8 +8,8 @@ import java.io.IOException;
  * that the content of this sequence occupies.
  * <p>
  * For X.690 syntax rules, see {@link ASN1Sequence}.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DERSequence
     extends ASN1Sequence
 {

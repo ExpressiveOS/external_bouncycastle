@@ -5,8 +5,8 @@ import java.security.spec.EncodedKeySpec;
 
 /**
  * An encoded key spec that just wraps the minimal data for a public/private key representation.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class RawEncodedKeySpec
     extends EncodedKeySpec
 {

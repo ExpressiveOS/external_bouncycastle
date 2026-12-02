@@ -7,8 +7,8 @@ import com.android.internal.org.bouncycastle.crypto.InvalidCipherTextException;
 
 /**
  * Block cipher padders are expected to conform to this interface
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface BlockCipherPadding
 {
     /**

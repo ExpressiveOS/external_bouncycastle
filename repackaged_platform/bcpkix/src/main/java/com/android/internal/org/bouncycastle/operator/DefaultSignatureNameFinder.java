@@ -26,8 +26,8 @@ import com.android.internal.org.bouncycastle.asn1.x9.X9ObjectIdentifiers;
 
 /**
  * Class for return signature names from OIDs or AlgorithmIdentifiers
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DefaultSignatureNameFinder
     implements AlgorithmNameFinder
 {

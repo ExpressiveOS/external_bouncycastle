@@ -19,9 +19,7 @@ import com.android.internal.org.bouncycastle.asn1.x500.X500NameStyle;
 import com.android.internal.org.bouncycastle.util.Strings;
 import com.android.internal.org.bouncycastle.util.encoders.Hex;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class IETFUtils
 {
     private static String unescape(String elt)

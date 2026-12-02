@@ -11,9 +11,7 @@ import com.android.org.bouncycastle.asn1.ASN1Util;
 import com.android.org.bouncycastle.asn1.DERNull;
 import com.android.org.bouncycastle.asn1.DERTaggedObject;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class CertStatus
     extends ASN1Object
     implements ASN1Choice

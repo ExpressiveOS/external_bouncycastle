@@ -14,8 +14,8 @@ import com.android.internal.org.bouncycastle.asn1.x500.style.BCStyle;
 /**
  * The default converter for X509 DN entries when going from their
  * string value to ASN.1 strings.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class X509DefaultEntryConverter
     extends X509NameEntryConverter
 {

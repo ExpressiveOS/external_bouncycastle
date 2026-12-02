@@ -7,9 +7,7 @@ import com.android.internal.org.bouncycastle.crypto.KeyGenerationParameters;
 import com.android.internal.org.bouncycastle.crypto.constraints.DefaultServiceProperties;
 import com.android.internal.org.bouncycastle.crypto.params.DESedeParameters;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DESedeKeyGenerator
     extends DESKeyGenerator
 {

@@ -3,8 +3,8 @@ package com.android.org.bouncycastle.util;
 
 /**
  * Utility methods and constants for ints.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class Integers
 {
     public static final int BYTES = 4;
