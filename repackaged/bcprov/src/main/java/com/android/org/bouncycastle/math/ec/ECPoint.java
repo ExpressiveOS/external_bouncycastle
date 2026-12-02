@@ -9,8 +9,8 @@ import com.android.org.bouncycastle.crypto.CryptoServicesRegistrar;
 
 /**
  * base class for points on elliptic curves.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ECPoint
 {
     protected final static ECFieldElement[] EMPTY_ZS = new ECFieldElement[0];
@@ -555,9 +555,7 @@ public abstract class ECPoint
         return this.getCurve().getMultiplier().multiply(this, k);
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static abstract class AbstractFp extends ECPoint
     {
         protected AbstractFp(ECCurve curve, ECFieldElement x, ECFieldElement y)
@@ -631,8 +629,8 @@ public abstract class ECPoint
 
     /**
      * Elliptic curve points over Fp
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Fp extends AbstractFp
     {
         Fp(ECCurve curve, ECFieldElement x, ECFieldElement y)
@@ -1344,9 +1342,7 @@ public abstract class ECPoint
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static abstract class AbstractF2m extends ECPoint
     {
         protected AbstractF2m(ECCurve curve, ECFieldElement x, ECFieldElement y)
@@ -1638,8 +1634,8 @@ public abstract class ECPoint
 
     /**
      * Elliptic curve points over F2m
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class F2m extends AbstractF2m
     {
         F2m(ECCurve curve, ECFieldElement x, ECFieldElement y)

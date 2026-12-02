@@ -12,8 +12,8 @@ import com.android.internal.org.bouncycastle.util.Arrays;
  * At ISO-10646:2011 the term "BMP" has been withdrawn, and replaced by
  * term "UCS-2".
  * </p>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ASN1BMPString
     extends ASN1Primitive
     implements ASN1String

@@ -8,9 +8,7 @@ import com.android.internal.org.bouncycastle.asn1.ASN1Primitive;
 import com.android.internal.org.bouncycastle.asn1.ASN1Sequence;
 import com.android.internal.org.bouncycastle.asn1.x509.AlgorithmIdentifier;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class KeyDerivationFunc
     extends ASN1Object
 {

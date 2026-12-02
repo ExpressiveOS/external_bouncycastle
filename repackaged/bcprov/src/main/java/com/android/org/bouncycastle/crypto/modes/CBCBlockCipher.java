@@ -10,8 +10,8 @@ import com.android.org.bouncycastle.util.Arrays;
 
 /**
  * implements Cipher-Block-Chaining (CBC) mode on top of a simple cipher.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class CBCBlockCipher
     extends DefaultMultiBlockCipher
     implements CBCModeCipher

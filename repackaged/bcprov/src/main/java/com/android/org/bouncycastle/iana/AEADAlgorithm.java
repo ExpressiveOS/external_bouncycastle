@@ -3,8 +3,8 @@ package com.android.org.bouncycastle.iana;
 
 /**
  * RFC 5116 
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class AEADAlgorithm
 {
     public static final int AEAD_AES_128_GCM = 1;

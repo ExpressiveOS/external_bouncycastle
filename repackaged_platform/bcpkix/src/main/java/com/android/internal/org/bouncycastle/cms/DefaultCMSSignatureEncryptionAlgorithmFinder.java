@@ -14,9 +14,7 @@ import com.android.internal.org.bouncycastle.asn1.pkcs.PKCSObjectIdentifiers;
 import com.android.internal.org.bouncycastle.asn1.teletrust.TeleTrusTObjectIdentifiers;
 import com.android.internal.org.bouncycastle.asn1.x509.AlgorithmIdentifier;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DefaultCMSSignatureEncryptionAlgorithmFinder
     implements CMSSignatureEncryptionAlgorithmFinder
 {

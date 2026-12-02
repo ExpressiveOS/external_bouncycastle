@@ -43,8 +43,8 @@ import com.android.org.bouncycastle.util.io.pem.PemObject;
 
 /**
  * CertPath implementation for X.509 certificates.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public  class PKIXCertPath
     extends CertPath
 {

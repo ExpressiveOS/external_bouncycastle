@@ -21,9 +21,9 @@ import com.android.internal.org.bouncycastle.asn1.x500.X500Name;
  *      subjectPublicKeyInfo    SubjectPublicKeyInfo,
  *      }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  *
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class V1TBSCertificateGenerator
 {
     DERTaggedObject         version = new DERTaggedObject(true, 0, new ASN1Integer(0));

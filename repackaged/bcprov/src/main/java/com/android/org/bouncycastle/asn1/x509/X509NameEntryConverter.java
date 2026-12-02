@@ -46,8 +46,8 @@ import com.android.org.bouncycastle.util.encoders.Hex;
  *     }
  * }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class X509NameEntryConverter
 {
     /**

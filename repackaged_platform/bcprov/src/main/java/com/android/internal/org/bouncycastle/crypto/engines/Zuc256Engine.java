@@ -6,8 +6,8 @@ import com.android.internal.org.bouncycastle.util.Memoable;
 /**
  * Zuc256 implementation.
  * Based on https://www.is.cas.cn/ztzl2016/zouchongzhi/201801/W020180126529970733243.pdf
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public final class Zuc256Engine
     extends Zuc256CoreEngine
 {

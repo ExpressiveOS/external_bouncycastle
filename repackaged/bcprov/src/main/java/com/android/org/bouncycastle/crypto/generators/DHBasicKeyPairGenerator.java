@@ -20,8 +20,8 @@ import com.android.org.bouncycastle.crypto.params.DHPublicKeyParameters;
  *
  * This generates keys consistent for use with the basic algorithm for
  * Diffie-Hellman.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DHBasicKeyPairGenerator
     implements AsymmetricCipherKeyPairGenerator
 {

@@ -56,8 +56,8 @@ import com.android.org.bouncycastle.util.Arrays;
  * an encoding for any component value which is equal to
  * its default value.
  * </p>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ASN1Sequence
     extends ASN1Primitive
     implements com.android.org.bouncycastle.util.Iterable<ASN1Encodable>

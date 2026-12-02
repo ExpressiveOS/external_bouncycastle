@@ -19,9 +19,7 @@ import com.android.internal.org.bouncycastle.jcajce.provider.asymmetric.util.PKC
 import com.android.internal.org.bouncycastle.jce.interfaces.PKCS12BagAttributeCarrier;
 import com.android.internal.org.bouncycastle.util.Strings;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BCRSAPrivateKey
     implements RSAPrivateKey, PKCS12BagAttributeCarrier
 {

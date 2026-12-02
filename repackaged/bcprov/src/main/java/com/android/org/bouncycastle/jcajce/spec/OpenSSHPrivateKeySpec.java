@@ -6,8 +6,8 @@ import java.security.spec.EncodedKeySpec;
 /**
  * OpenSSHPrivateKeySpec holds and encoded OpenSSH private key.
  * The format of the key can be either ASN.1 or OpenSSH.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class OpenSSHPrivateKeySpec
     extends EncodedKeySpec
 {

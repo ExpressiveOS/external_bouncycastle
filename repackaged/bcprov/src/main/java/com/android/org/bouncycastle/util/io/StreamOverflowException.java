@@ -5,8 +5,8 @@ import java.io.IOException;
 
 /**
  * Exception thrown when too much data is written to an InputStream
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class StreamOverflowException
     extends IOException
 {

@@ -11,8 +11,8 @@ package com.android.org.bouncycastle.crypto;
  * OFB one the last block may not be a multiple of the block size. Use this class
  * for construction rather than BufferedBlockCipher as BufferedBlockCipher will eventually
  * turn into an interface.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DefaultBufferedBlockCipher
     extends BufferedBlockCipher
 {

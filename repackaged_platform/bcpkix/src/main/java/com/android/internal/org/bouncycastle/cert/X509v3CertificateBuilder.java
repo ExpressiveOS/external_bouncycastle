@@ -34,8 +34,8 @@ import com.android.internal.org.bouncycastle.util.Exceptions;
 
 /**
  * class to produce an X.509 Version 3 certificate.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class X509v3CertificateBuilder
 {
     private V3TBSCertificateGenerator   tbsGen;

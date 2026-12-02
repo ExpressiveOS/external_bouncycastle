@@ -5,9 +5,7 @@ import java.security.spec.AlgorithmParameterSpec;
 
 import com.android.org.bouncycastle.util.Arrays;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class UserKeyingMaterialSpec
     implements AlgorithmParameterSpec
 {

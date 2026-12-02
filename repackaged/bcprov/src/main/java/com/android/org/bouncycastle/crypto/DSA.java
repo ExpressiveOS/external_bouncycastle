@@ -5,8 +5,8 @@ import java.math.BigInteger;
 
 /**
  * interface for classes implementing algorithms modeled similar to the Digital Signature Alorithm.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface DSA
 {
     /**

@@ -7,8 +7,8 @@ import java.io.IOException;
  * An ASN.1 DER NULL object.
  * <p>
  * Preferably use the constant:  DERNull.INSTANCE.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DERNull
     extends ASN1Null
 {

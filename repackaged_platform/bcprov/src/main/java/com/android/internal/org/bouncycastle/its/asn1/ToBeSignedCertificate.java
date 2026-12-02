@@ -22,8 +22,8 @@ import com.android.internal.org.bouncycastle.asn1.ASN1Sequence;
  *         ...
  *     }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ToBeSignedCertificate
     extends ASN1Object
 {

@@ -3,8 +3,8 @@ package com.android.org.bouncycastle.asn1;
 
 /**
  * Class representing the Definite-Length-type External
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DLExternal
     extends ASN1External
 {

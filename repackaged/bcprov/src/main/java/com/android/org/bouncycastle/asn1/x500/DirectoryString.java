@@ -16,8 +16,8 @@ import com.android.org.bouncycastle.asn1.DERUTF8String;
 
 /**
  * The DirectoryString CHOICE object.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DirectoryString
     extends ASN1Object
     implements ASN1Choice, ASN1String

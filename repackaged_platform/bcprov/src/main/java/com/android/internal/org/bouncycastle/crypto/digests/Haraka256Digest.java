@@ -11,8 +11,8 @@ import com.android.internal.org.bouncycastle.util.Bytes;
  * <p>
  * Haraka256-256 with reference to Python Reference Impl from: https://github.com/kste/haraka
  * </p>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class Haraka256Digest
     extends HarakaBase
 {

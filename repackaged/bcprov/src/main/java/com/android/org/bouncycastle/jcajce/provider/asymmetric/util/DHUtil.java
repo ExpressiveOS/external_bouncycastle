@@ -17,8 +17,8 @@ import com.android.org.bouncycastle.jcajce.provider.asymmetric.dh.BCDHPublicKey;
 /**
  * utility class for converting jce/jca DH objects
  * objects into their org.bouncycastle.crypto counterparts.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DHUtil
 {
     static public AsymmetricKeyParameter generatePublicKeyParameter(

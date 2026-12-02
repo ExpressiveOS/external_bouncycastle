@@ -13,8 +13,8 @@ import com.android.internal.org.bouncycastle.asn1.DEROctetString;
  *         sha256HashedData OCTET STRING (SIZE(32))
  *     }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class HashedData
     extends ASN1Object
     implements ASN1Choice

@@ -18,8 +18,8 @@ import com.android.org.bouncycastle.util.Pack;
 
 /**
  * Optimal Asymmetric Encryption Padding (OAEP) - see PKCS 1 V 2.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class OAEPEncoding
     implements AsymmetricBlockCipher
 {

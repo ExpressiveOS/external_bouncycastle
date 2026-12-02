@@ -6,12 +6,11 @@ import java.math.BigInteger;
 
 /**
  * @deprecated Use ASN1Enumerated instead of this.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DEREnumerated
     extends ASN1Enumerated
-{
-    /**
+{    /**
      * @param bytes the value of this enumerated as an encoded BigInteger (signed).
      * @deprecated use ASN1Enumerated
      */

@@ -6,9 +6,7 @@ import java.security.SecureRandom;
 
 import com.android.org.bouncycastle.crypto.params.DHParameters;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DHParametersGenerator
 {
     private int             size;

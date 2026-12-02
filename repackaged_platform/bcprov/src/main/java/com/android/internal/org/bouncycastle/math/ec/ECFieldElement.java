@@ -8,9 +8,7 @@ import com.android.internal.org.bouncycastle.util.Arrays;
 import com.android.internal.org.bouncycastle.util.BigIntegers;
 import com.android.internal.org.bouncycastle.util.Integers;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ECFieldElement
     implements ECConstants
 {
@@ -92,16 +90,12 @@ public abstract class ECFieldElement
         return BigIntegers.asUnsignedByteArray((getFieldSize() + 7) / 8, toBigInteger());
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static abstract class AbstractFp extends ECFieldElement
     {
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Fp extends AbstractFp
     {
         BigInteger q, r, x;
@@ -490,9 +484,7 @@ public abstract class ECFieldElement
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static abstract class AbstractF2m extends ECFieldElement
     {
         public ECFieldElement halfTrace()
@@ -574,8 +566,8 @@ public abstract class ECFieldElement
      * representation. Both trinomial (TPB) and pentanomial (PPB) polynomial
      * basis representations are supported. Gaussian normal basis (GNB)
      * representation is not supported.
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class F2m extends AbstractF2m
     {
         /**

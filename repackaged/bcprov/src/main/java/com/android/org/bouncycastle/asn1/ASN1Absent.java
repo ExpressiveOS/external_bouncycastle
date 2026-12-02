@@ -5,8 +5,8 @@ import java.io.IOException;
 
 /**
  * An ASN1 class that encodes to nothing, used in the OER library to deal with the Optional type.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ASN1Absent
     extends ASN1Primitive
 {

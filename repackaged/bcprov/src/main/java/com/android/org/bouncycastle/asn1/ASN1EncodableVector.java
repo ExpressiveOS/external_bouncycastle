@@ -3,8 +3,8 @@ package com.android.org.bouncycastle.asn1;
 
 /**
  * Mutable class for building ASN.1 constructed objects such as SETs or SEQUENCEs.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ASN1EncodableVector
 {
     static final ASN1Encodable[] EMPTY_ELEMENTS = new ASN1Encodable[0];

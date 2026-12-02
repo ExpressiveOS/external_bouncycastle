@@ -7,9 +7,7 @@ import java.math.BigInteger;
 
 import com.android.internal.org.bouncycastle.util.Arrays;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ASN1RelativeOID
     extends ASN1Primitive
 {

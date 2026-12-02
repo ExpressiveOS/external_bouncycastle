@@ -8,8 +8,8 @@ import com.android.org.bouncycastle.math.ec.ECFieldElement;
 
 /**
  * class for processing an FieldElement as a DER object.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class X9FieldElement
     extends ASN1Object
 {

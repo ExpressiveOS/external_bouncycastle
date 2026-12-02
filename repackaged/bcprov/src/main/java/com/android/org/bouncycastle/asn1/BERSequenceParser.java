@@ -7,8 +7,8 @@ import java.io.IOException;
  * Parser for indefinite-length SEQUENCEs.
  * 
  * @deprecated Check for 'ASN1SequenceParser' instead 
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BERSequenceParser
     implements ASN1SequenceParser
 {

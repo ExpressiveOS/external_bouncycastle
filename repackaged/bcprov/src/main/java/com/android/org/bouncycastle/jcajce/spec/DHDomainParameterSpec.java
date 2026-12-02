@@ -10,8 +10,8 @@ import com.android.org.bouncycastle.crypto.params.DHValidationParameters;
 
 /**
  * Extension class for DHParameterSpec that wraps a DHDomainParameters object and provides the q domain parameter.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DHDomainParameterSpec
     extends DHParameterSpec
 {

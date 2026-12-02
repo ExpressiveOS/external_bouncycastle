@@ -8,9 +8,7 @@ import com.android.internal.org.bouncycastle.crypto.Digest;
 // BEGIN Android-removed:
 // import org.bouncycastle.crypto.Xof;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BCMessageDigest
     extends MessageDigest
 {

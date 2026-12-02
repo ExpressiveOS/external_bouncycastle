@@ -5,8 +5,8 @@ package com.android.org.bouncycastle.util;
  * Interface a selector from a store should conform to.
  *
  * @param <T> the type stored in the store.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface Selector<T>
     extends Cloneable
 {

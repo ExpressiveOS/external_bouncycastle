@@ -30,8 +30,8 @@ import com.android.internal.org.bouncycastle.asn1.DERBitString;
  * <li>clause 7.10.3 for CRLs: and</li>
  * <li>clause 11.4 for AVLs.</li>
  * </ul>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class AltSignatureValue
     extends ASN1Object
 {

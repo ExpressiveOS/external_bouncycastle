@@ -3,8 +3,8 @@ package com.android.internal.org.bouncycastle.cert;
 
 /**
  * General checked Exception thrown in the cert package and its sub-packages.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class CertException
     extends Exception
 {

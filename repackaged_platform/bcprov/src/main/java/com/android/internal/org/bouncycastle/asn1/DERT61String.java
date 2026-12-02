@@ -4,8 +4,8 @@ package com.android.internal.org.bouncycastle.asn1;
 /**
  * DER T61String (also the teletex string), try not to use this if you don't need to. The standard support the encoding for
  * this has been withdrawn.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DERT61String
     extends ASN1T61String
 {

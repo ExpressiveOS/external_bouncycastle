@@ -23,8 +23,8 @@ import com.android.internal.org.bouncycastle.util.BigIntegers;
 
 /**
  * EC-DSA as described in X9.62
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ECDSASigner
     implements ECConstants, DSAExt
 {

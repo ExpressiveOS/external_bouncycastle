@@ -20,8 +20,8 @@ import com.android.internal.org.bouncycastle.util.Strings;
  *      cRLIssuer         [2] GeneralNames OPTIONAL
  * }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DistributionPoint
     extends ASN1Object
 {

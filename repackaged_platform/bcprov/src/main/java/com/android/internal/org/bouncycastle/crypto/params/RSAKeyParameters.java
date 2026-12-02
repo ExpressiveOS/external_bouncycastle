@@ -8,9 +8,7 @@ import com.android.internal.org.bouncycastle.math.Primes;
 import com.android.internal.org.bouncycastle.util.BigIntegers;
 import com.android.internal.org.bouncycastle.util.Properties;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class RSAKeyParameters
     extends AsymmetricKeyParameter
 {

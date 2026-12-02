@@ -8,8 +8,8 @@ import com.android.internal.org.bouncycastle.crypto.InvalidCipherTextException;
 /**
  * A padder that adds the padding according to the scheme referenced in
  * ISO 7814-4 - scheme 2 from ISO 9797-1. The first byte is 0x80, rest is 0x00
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ISO7816d4Padding
     implements BlockCipherPadding
 {

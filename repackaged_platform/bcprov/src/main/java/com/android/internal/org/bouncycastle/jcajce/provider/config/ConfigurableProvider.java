@@ -9,8 +9,8 @@ import com.android.internal.org.bouncycastle.jcajce.provider.util.AsymmetricKeyI
 /**
  * Implemented by the BC provider. This allows setting of hidden parameters,
  * such as the ImplicitCA parameters from X.962, if used.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface ConfigurableProvider
 {
     /**

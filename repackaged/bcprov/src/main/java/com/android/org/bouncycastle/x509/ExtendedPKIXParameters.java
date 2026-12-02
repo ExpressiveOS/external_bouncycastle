@@ -21,8 +21,8 @@ import com.android.org.bouncycastle.util.Store;
  * This class extends the PKIXParameters with a validity model parameter.
  *
  * @deprecated use PKIXExtendedParameters
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ExtendedPKIXParameters
     extends PKIXParameters
 {

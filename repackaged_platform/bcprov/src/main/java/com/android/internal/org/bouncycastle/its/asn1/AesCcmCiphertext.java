@@ -16,8 +16,8 @@ import com.android.internal.org.bouncycastle.asn1.DERSequence;
  *         ccmCiphertext Opaque -- 16 bytes longer than plaintext
  *     }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class AesCcmCiphertext
     extends ASN1Object
 {

@@ -6,9 +6,7 @@ import java.security.SecureRandom;
 import com.android.org.bouncycastle.crypto.CipherParameters;
 import com.android.org.bouncycastle.crypto.CryptoServicesRegistrar;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ParametersWithRandom
     implements CipherParameters
 {

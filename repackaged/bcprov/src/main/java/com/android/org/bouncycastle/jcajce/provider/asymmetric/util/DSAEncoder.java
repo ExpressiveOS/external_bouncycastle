@@ -6,8 +6,8 @@ import java.math.BigInteger;
 
 /**
  * @deprecated No longer used
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface DSAEncoder
 {
     byte[] encode(BigInteger r, BigInteger s)

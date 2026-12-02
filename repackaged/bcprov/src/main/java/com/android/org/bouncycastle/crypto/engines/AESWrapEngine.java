@@ -6,8 +6,8 @@ package com.android.org.bouncycastle.crypto.engines;
  * Specification.
  * <p>
  * For further details see: <a href="https://csrc.nist.gov/encryption/kms/key-wrap.pdf">https://csrc.nist.gov/encryption/kms/key-wrap.pdf</a>.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class AESWrapEngine
     extends RFC3394WrapEngine
 {

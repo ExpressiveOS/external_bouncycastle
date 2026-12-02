@@ -5,8 +5,8 @@ import javax.crypto.SecretKey;
 
 /**
  * Base interface for keys associated with various password based key derivation functions (PBKDF).
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface PBKDFKey
     extends SecretKey
 {

@@ -15,8 +15,8 @@ import com.android.org.bouncycastle.util.Strings;
  * See X.680 section 37.2.
  * <p>
  * Explicit character set escape sequences are not allowed.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ASN1NumericString
     extends ASN1Primitive
     implements ASN1String

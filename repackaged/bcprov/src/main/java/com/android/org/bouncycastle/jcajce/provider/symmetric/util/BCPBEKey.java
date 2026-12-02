@@ -14,9 +14,7 @@ import com.android.org.bouncycastle.crypto.params.KeyParameter;
 import com.android.org.bouncycastle.crypto.params.ParametersWithIV;
 import com.android.org.bouncycastle.util.Arrays;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BCPBEKey
     implements PBEKey, Destroyable
 {

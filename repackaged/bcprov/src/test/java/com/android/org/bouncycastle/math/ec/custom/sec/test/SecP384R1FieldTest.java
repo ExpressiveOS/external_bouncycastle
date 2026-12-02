@@ -12,9 +12,7 @@ import com.android.org.bouncycastle.math.raw.Nat;
 
 import junit.framework.TestCase;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SecP384R1FieldTest extends TestCase
 {
     private static final SecureRandom RANDOM = new SecureRandom();

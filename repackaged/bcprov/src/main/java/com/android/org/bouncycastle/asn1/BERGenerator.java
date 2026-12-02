@@ -6,8 +6,8 @@ import java.io.OutputStream;
 
 /**
  * Base class for generators for indefinite-length structures.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class BERGenerator
     extends ASN1Generator
 {

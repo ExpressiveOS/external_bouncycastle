@@ -7,8 +7,8 @@ package com.android.internal.org.bouncycastle.util.encoders;
  * Decoding of UTF-8 is based on a presentation by Bob Steagall at CppCon2018 (see
  * https://github.com/BobSteagall/CppCon2018). It uses a Deterministic Finite Automaton (DFA) to
  * recognize and decode multi-byte code points.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class UTF8
 {
     // Constants for the categorization of code units

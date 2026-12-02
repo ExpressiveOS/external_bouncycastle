@@ -7,8 +7,8 @@ import java.util.Enumeration;
 
 /**
  * Stream that produces output based on the default encoding for the passed in objects.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ASN1OutputStream
 {
     public static ASN1OutputStream create(OutputStream out)

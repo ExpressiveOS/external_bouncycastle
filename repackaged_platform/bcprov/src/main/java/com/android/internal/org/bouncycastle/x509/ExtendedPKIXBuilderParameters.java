@@ -19,8 +19,8 @@ import java.util.Set;
  * @see java.security.cert.PKIXBuilderParameters
  * @see com.android.internal.org.bouncycastle.jce.provider.PKIXCertPathBuilderSpi
  * @deprecated use PKIXExtendedBuilderParameters
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ExtendedPKIXBuilderParameters extends ExtendedPKIXParameters
 {
 

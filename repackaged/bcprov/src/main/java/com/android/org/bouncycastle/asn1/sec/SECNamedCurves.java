@@ -18,9 +18,7 @@ import com.android.org.bouncycastle.math.ec.endo.ScalarSplitParameters;
 import com.android.org.bouncycastle.util.Strings;
 import com.android.org.bouncycastle.util.encoders.Hex;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SECNamedCurves
 {
     private static X9ECPoint configureBasepoint(ECCurve curve, String encoding)

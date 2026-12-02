@@ -121,9 +121,7 @@ import com.android.org.bouncycastle.util.Properties;
 import com.android.org.bouncycastle.util.Strings;
 import com.android.org.bouncycastle.util.encoders.Hex;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PKCS12KeyStoreSpi
     extends KeyStoreSpi
     implements PKCSObjectIdentifiers, X509ObjectIdentifiers, BCKeyStore
@@ -1862,9 +1860,7 @@ public class PKCS12KeyStoreSpi
     }
 
     // Android-changed: Use default provider for JCA algorithms instead of BC
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class BCPKCS12KeyStore
         extends PKCS12KeyStoreSpi
     {

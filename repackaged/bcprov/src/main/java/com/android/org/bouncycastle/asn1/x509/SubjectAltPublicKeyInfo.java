@@ -31,8 +31,8 @@ import com.android.org.bouncycastle.asn1.DERSequence;
  * <br/>
  * NOTE – It is recommended that it be flagged as non-critical. Flagging it as critical would require relying parties to understand this
  * extension and the alternative public-key algorithm.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SubjectAltPublicKeyInfo
     extends ASN1Object
 {

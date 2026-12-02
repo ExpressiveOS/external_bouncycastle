@@ -11,8 +11,8 @@ import com.android.internal.org.bouncycastle.util.Memoable;
  * <p>
  * <b>NOTE</b>: This algorithm is only included for backwards compatability
  * with legacy applications, it's not secure, don't use it for anything new!
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class MD4Digest
         extends GeneralDigest
 {

@@ -17,8 +17,8 @@ import com.android.internal.org.bouncycastle.util.BigIntegers;
 /**
  * The Digital Signature Algorithm - as described in "Handbook of Applied
  * Cryptography", pages 452 - 453.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DSASigner
     implements DSAExt
 {

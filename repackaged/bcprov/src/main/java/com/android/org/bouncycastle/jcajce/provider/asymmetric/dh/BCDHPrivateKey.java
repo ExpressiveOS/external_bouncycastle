@@ -32,9 +32,7 @@ import com.android.org.bouncycastle.jcajce.spec.DHExtendedPrivateKeySpec;
 import com.android.org.bouncycastle.jce.interfaces.PKCS12BagAttributeCarrier;
 
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BCDHPrivateKey
     implements DHPrivateKey, PKCS12BagAttributeCarrier
 {

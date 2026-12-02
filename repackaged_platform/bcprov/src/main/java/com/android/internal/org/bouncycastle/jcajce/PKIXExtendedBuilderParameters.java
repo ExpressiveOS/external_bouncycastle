@@ -13,15 +13,15 @@ import java.util.Set;
  * This class contains extended parameters for PKIX certification path builders.
  * 
  * @see PKIXBuilderParameters
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PKIXExtendedBuilderParameters
     implements CertPathParameters
 {
     /**
      * Builder for a PKIXExtendedBuilderParameters object.
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Builder
     {
         private final PKIXExtendedParameters baseParameters;

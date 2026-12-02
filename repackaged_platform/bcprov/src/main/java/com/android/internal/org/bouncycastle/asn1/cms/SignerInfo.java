@@ -72,8 +72,8 @@ import com.android.internal.org.bouncycastle.asn1.x509.AlgorithmIdentifier;
  * 
  * SignatureValue ::= OCTET STRING
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SignerInfo
     extends ASN1Object
 {

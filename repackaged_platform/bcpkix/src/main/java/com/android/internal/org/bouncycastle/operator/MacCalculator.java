@@ -8,8 +8,8 @@ import com.android.internal.org.bouncycastle.asn1.x509.AlgorithmIdentifier;
 /**
  * General interface for a key initialized operator that is able to calculate a MAC from
  * a stream of output.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface MacCalculator
 {
     AlgorithmIdentifier getAlgorithmIdentifier();

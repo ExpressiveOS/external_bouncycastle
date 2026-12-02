@@ -5,8 +5,8 @@ import java.io.OutputStream;
 
 /**
  * Base interface for extra methods required for handling associated data in AEAD ciphers.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface AADProcessor
 {
     /**

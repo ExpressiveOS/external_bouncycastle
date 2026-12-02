@@ -6,9 +6,7 @@ import java.math.BigInteger;
 import com.android.internal.org.bouncycastle.crypto.CipherParameters;
 import com.android.internal.org.bouncycastle.util.Properties;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DHParameters
     implements CipherParameters
 {

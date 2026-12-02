@@ -10,9 +10,7 @@ import com.android.internal.org.bouncycastle.asn1.ntt.NTTObjectIdentifiers;
 import com.android.internal.org.bouncycastle.asn1.pkcs.PKCSObjectIdentifiers;
 import com.android.internal.org.bouncycastle.util.Integers;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SecretKeyUtil
 {
     private static Map keySizes = new HashMap();

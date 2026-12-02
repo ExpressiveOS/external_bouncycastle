@@ -4,8 +4,8 @@ package com.android.internal.org.bouncycastle.crypto;
 /**
  * Base interface for mapping from an alphabet to a set of indexes
  * suitable for use with FPE.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface AlphabetMapper
 {
     /**

@@ -5,8 +5,8 @@ import java.util.Iterator;
 
 /**
  * Utility class to allow use of Iterable feature in JDK 1.5+
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface Iterable<T>
     extends java.lang.Iterable<T>
 {

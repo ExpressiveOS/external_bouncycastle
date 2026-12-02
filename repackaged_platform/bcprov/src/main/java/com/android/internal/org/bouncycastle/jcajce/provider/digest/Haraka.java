@@ -5,9 +5,7 @@ import com.android.internal.org.bouncycastle.crypto.digests.Haraka256Digest;
 import com.android.internal.org.bouncycastle.crypto.digests.Haraka512Digest;
 import com.android.internal.org.bouncycastle.jcajce.provider.config.ConfigurableProvider;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class Haraka
 {
     private Haraka()
@@ -15,9 +13,7 @@ public class Haraka
 
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     static public class Digest256
         extends BCMessageDigest
         implements Cloneable
@@ -37,9 +33,7 @@ public class Haraka
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     static public class Digest512
         extends BCMessageDigest
         implements Cloneable
@@ -59,9 +53,7 @@ public class Haraka
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Mappings
         extends DigestAlgorithmProvider
     {

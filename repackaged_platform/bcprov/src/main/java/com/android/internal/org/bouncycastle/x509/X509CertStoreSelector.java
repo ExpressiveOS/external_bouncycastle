@@ -15,8 +15,8 @@ import com.android.internal.org.bouncycastle.util.Selector;
  * @see com.android.internal.org.bouncycastle.x509.X509Store
  * @see com.android.internal.org.bouncycastle.jce.provider.X509StoreCertCollection
  * @deprecated use the classes under org.bouncycastle.cert.selector
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class X509CertStoreSelector
     extends X509CertSelector
     implements Selector

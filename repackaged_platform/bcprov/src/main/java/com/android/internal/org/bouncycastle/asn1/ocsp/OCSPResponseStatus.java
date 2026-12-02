@@ -23,8 +23,8 @@ import com.android.internal.org.bouncycastle.asn1.ASN1Primitive;
  *     unauthorized          (6)   --Request unauthorized
  * }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class OCSPResponseStatus
     extends ASN1Object
 {

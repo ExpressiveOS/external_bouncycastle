@@ -8,8 +8,8 @@ import com.android.org.bouncycastle.util.Arrays;
 /**
  * ASN.1 UniversalString object - encodes UNICODE (ISO 10646) characters using 32-bit format. In Java we
  * have no way of representing this directly so we rely on byte arrays to carry these.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ASN1UniversalString
     extends ASN1Primitive
     implements ASN1String

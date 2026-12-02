@@ -16,9 +16,7 @@ import com.android.org.bouncycastle.crypto.params.KeyParameter;
 import com.android.org.bouncycastle.internal.asn1.cms.GCMParameters;
 import com.android.org.bouncycastle.util.Integers;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class GcmSpecUtil
 {
     static final Class gcmSpecClass;

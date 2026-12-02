@@ -5,16 +5,12 @@ import com.android.org.bouncycastle.asn1.pkcs.PKCSObjectIdentifiers;
 import com.android.org.bouncycastle.jcajce.provider.config.ConfigurableProvider;
 import com.android.org.bouncycastle.jcajce.provider.util.AsymmetricAlgorithmProvider;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class LMS
 {
     private static final String PREFIX = "com.android.org.bouncycastle.pqc.jcajce.provider" + ".lms.";
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Mappings
         extends AsymmetricAlgorithmProvider
     {

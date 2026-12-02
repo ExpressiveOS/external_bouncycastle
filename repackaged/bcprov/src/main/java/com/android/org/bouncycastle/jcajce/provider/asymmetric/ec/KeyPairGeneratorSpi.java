@@ -29,9 +29,7 @@ import com.android.org.bouncycastle.math.ec.ECCurve;
 import com.android.org.bouncycastle.math.ec.ECPoint;
 import com.android.org.bouncycastle.util.Integers;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class KeyPairGeneratorSpi
     extends java.security.KeyPairGenerator
 {
@@ -40,9 +38,7 @@ public abstract class KeyPairGeneratorSpi
         super(algorithmName);
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class EC
         extends KeyPairGeneratorSpi
     {
@@ -259,9 +255,7 @@ public abstract class KeyPairGeneratorSpi
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class ECDSA
         extends EC
     {
@@ -271,9 +265,7 @@ public abstract class KeyPairGeneratorSpi
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class ECDH
         extends EC
     {
@@ -283,9 +275,7 @@ public abstract class KeyPairGeneratorSpi
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class ECDHC
         extends EC
     {
@@ -295,9 +285,7 @@ public abstract class KeyPairGeneratorSpi
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class ECMQV
         extends EC
     {

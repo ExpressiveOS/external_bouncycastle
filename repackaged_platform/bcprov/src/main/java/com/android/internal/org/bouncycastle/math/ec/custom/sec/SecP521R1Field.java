@@ -9,9 +9,7 @@ import com.android.internal.org.bouncycastle.math.raw.Nat;
 import com.android.internal.org.bouncycastle.math.raw.Nat512;
 import com.android.internal.org.bouncycastle.util.Pack;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SecP521R1Field
 {
     // 2^521 - 1

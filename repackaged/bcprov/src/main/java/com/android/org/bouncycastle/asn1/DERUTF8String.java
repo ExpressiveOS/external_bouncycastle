@@ -3,8 +3,8 @@ package com.android.org.bouncycastle.asn1;
 
 /**
  * DER UTF8String object.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DERUTF8String
     extends ASN1UTF8String
 {

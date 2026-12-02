@@ -9,8 +9,8 @@ import com.android.internal.org.bouncycastle.util.Selector;
 
 /**
  * a basic index for a signer.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SignerId
     implements Selector
 {

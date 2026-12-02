@@ -14,8 +14,8 @@ import com.android.internal.org.bouncycastle.asn1.ASN1Primitive;
  *         ecdsaBrainpoolP384r1Signature EcdsaP384Signature
  *     }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class Signature
     extends ASN1Object
     implements ASN1Choice

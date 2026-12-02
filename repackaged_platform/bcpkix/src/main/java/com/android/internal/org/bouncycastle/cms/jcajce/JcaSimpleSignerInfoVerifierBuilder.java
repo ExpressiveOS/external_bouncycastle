@@ -16,9 +16,7 @@ import com.android.internal.org.bouncycastle.operator.OperatorCreationException;
 import com.android.internal.org.bouncycastle.operator.jcajce.JcaContentVerifierProviderBuilder;
 import com.android.internal.org.bouncycastle.operator.jcajce.JcaDigestCalculatorProviderBuilder;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class JcaSimpleSignerInfoVerifierBuilder
 {
     private Helper helper = new Helper();

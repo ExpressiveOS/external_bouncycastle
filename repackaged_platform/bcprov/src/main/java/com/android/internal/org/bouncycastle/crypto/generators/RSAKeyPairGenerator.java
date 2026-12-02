@@ -19,8 +19,8 @@ import com.android.internal.org.bouncycastle.util.BigIntegers;
 
 /**
  * an RSA key pair generator.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class RSAKeyPairGenerator
     implements AsymmetricCipherKeyPairGenerator
 {

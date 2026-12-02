@@ -23,8 +23,8 @@ import com.android.org.bouncycastle.asn1.x509.X509Extensions;
  *     responses                SEQUENCE OF SingleResponse,
  *     responseExtensions   [1] EXPLICIT Extensions OPTIONAL }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ResponseData
     extends ASN1Object
 {

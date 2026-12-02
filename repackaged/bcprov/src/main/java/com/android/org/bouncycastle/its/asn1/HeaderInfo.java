@@ -21,8 +21,8 @@ import com.android.org.bouncycastle.asn1.DERSequence;
  *         requestedCertificate Certificate OPTIONAL
  *     }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class HeaderInfo
     extends ASN1Object
 {

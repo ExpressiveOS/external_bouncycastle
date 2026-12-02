@@ -20,8 +20,8 @@ import com.android.org.bouncycastle.asn1.x509.AlgorithmIdentifier;
  *    signature            BIT STRING,
  *    certs                [0] EXPLICIT SEQUENCE OF Certificate OPTIONAL }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BasicOCSPResponse
     extends ASN1Object
 {

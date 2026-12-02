@@ -6,8 +6,8 @@ import com.android.internal.org.bouncycastle.util.Bytes;
 
 /**
  * Base class for Haraka v2, https://eprint.iacr.org/2016/098.pdf
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class HarakaBase
     implements Digest
 {

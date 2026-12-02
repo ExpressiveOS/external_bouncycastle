@@ -3,8 +3,8 @@ package com.android.org.bouncycastle.crypto;
 
 /**
  * Base interface for a cipher engine capable of processing multiple blocks at a time.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface MultiBlockCipher
     extends BlockCipher
 {

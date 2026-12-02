@@ -15,9 +15,7 @@ import com.android.internal.org.bouncycastle.asn1.pkcs.CertificationRequestInfo;
 import com.android.internal.org.bouncycastle.asn1.x509.Extension;
 import com.android.internal.org.bouncycastle.operator.ContentVerifierProvider;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DeltaCertAttributeUtils
 {
     public static Extension makeDeltaCertificateExtension(DeltaCertificateRequestAttributeValue deltaReqAttr)

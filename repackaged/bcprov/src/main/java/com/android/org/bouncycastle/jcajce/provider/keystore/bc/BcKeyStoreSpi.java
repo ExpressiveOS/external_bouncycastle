@@ -62,9 +62,7 @@ import com.android.org.bouncycastle.util.Properties;
 import com.android.org.bouncycastle.util.io.Streams;
 import com.android.org.bouncycastle.util.io.TeeOutputStream;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BcKeyStoreSpi
     extends KeyStoreSpi
     implements BCKeyStore
@@ -986,8 +984,8 @@ public class BcKeyStoreSpi
      * touch you.
      *
      * Also referred to by the alias UBER.
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class BouncyCastleStore
         extends BcKeyStoreSpi
     {
@@ -1123,9 +1121,7 @@ public class BcKeyStoreSpi
         // END Android-added: new API for KeyStore probing.
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Std
        extends BcKeyStoreSpi
     {
@@ -1135,9 +1131,7 @@ public class BcKeyStoreSpi
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Version1
         extends BcKeyStoreSpi
     {

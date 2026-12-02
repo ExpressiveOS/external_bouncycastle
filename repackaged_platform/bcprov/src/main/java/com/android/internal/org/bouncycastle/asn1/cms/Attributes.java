@@ -22,8 +22,8 @@ import com.android.internal.org.bouncycastle.asn1.DLSet;
  * Attributes ::=
  *   SET SIZE(1..MAX) OF Attribute
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class Attributes
     extends ASN1Object
 {

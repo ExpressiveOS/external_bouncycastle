@@ -9,9 +9,7 @@ import com.android.internal.org.bouncycastle.math.raw.Nat;
 import com.android.internal.org.bouncycastle.math.raw.Nat384;
 import com.android.internal.org.bouncycastle.util.Pack;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SecP384R1Field
 {
     private static final long M = 0xFFFFFFFFL;

@@ -10,9 +10,7 @@ import com.android.internal.org.bouncycastle.operator.DigestCalculatorProvider;
 import com.android.internal.org.bouncycastle.operator.OperatorCreationException;
 import com.android.internal.org.bouncycastle.operator.SignatureAlgorithmIdentifierFinder;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SignerInformationVerifier
 {
     private ContentVerifierProvider verifierProvider;

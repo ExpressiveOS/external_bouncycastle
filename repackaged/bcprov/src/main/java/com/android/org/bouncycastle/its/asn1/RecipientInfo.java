@@ -11,8 +11,8 @@ package com.android.org.bouncycastle.its.asn1;
  *         rekRecipInfo PKRecipientInfo
  *     }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class RecipientInfo
 {
 }

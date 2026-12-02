@@ -10,8 +10,8 @@ import com.android.org.bouncycastle.util.BigIntegers;
 
 /**
  * Utility methods for generating primes and testing for primality.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class Primes
 {
     public static final int SMALL_FACTOR_LIMIT = 211;
@@ -24,8 +24,8 @@ public abstract class Primes
      * Used to return the output from the
      * {@linkplain Primes#enhancedMRProbablePrimeTest(BigInteger, SecureRandom, int) Enhanced
      * Miller-Rabin Probabilistic Primality Test}
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class MROutput
     {
         private static MROutput probablyPrime()
@@ -72,8 +72,8 @@ public abstract class Primes
      * Used to return the output from the
      * {@linkplain Primes#generateSTRandomPrime(Digest, int, byte[]) Shawe-Taylor Random_Prime
      * Routine}
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class STOutput
     {
         private BigInteger prime;

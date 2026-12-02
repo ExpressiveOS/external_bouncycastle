@@ -53,8 +53,8 @@ import com.android.internal.org.bouncycastle.operator.ContentVerifierProvider;
  *       issuerKeyHash       OCTET STRING, -- Hash of Issuers public key
  *       serialNumber        CertificateSerialNumber }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class OCSPReq
 {
     private static final X509CertificateHolder[] EMPTY_CERTS = new X509CertificateHolder[0];

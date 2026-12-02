@@ -8,8 +8,8 @@ import javax.crypto.spec.DHPublicKeySpec;
 
 /**
  * A DHPublicKeySpec that also carries a set of DH domain parameters.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DHExtendedPublicKeySpec
     extends DHPublicKeySpec
 {

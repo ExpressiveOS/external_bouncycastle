@@ -9,8 +9,8 @@ import java.util.Map;
 /**
  * Wrapper for a private key that carries annotations that can be used
  * for tracking or debugging.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class AnnotatedPrivateKey
     implements PrivateKey
 {

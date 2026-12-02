@@ -36,14 +36,12 @@ import com.android.org.bouncycastle.asn1.x500.X500Name;
  *                                         -- if present, shall be v2
  *                                }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class TBSCertList
     extends ASN1Object
 {
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class CRLEntry
         extends ASN1Object
     {

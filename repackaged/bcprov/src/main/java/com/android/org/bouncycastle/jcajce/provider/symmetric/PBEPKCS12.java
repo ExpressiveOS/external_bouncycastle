@@ -14,9 +14,7 @@ import com.android.org.bouncycastle.jcajce.provider.config.ConfigurableProvider;
 import com.android.org.bouncycastle.jcajce.provider.symmetric.util.BaseAlgorithmParameters;
 import com.android.org.bouncycastle.jcajce.provider.util.AlgorithmProvider;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PBEPKCS12
 {
     private PBEPKCS12()
@@ -24,9 +22,7 @@ public class PBEPKCS12
 
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class AlgParams
         extends BaseAlgorithmParameters
     {
@@ -110,9 +106,7 @@ public class PBEPKCS12
         }
     }
 
-    /**
-     * @hide This class is not part of the Android public SDK API
-     */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Mappings
         extends AlgorithmProvider
     {

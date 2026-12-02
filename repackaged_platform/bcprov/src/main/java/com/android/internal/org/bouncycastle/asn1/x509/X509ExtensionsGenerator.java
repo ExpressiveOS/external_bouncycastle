@@ -13,8 +13,8 @@ import com.android.internal.org.bouncycastle.asn1.DEROctetString;
 /**
  * Generator for X.509 extensions
  * @deprecated use org.bouncycastle.asn1.x509.ExtensionsGenerator
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class X509ExtensionsGenerator
 {
     private Hashtable extensions = new Hashtable();

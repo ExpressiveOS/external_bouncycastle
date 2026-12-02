@@ -4,9 +4,7 @@ package com.android.internal.org.bouncycastle.crypto.modes;
 import com.android.internal.org.bouncycastle.crypto.BlockCipher;
 import com.android.internal.org.bouncycastle.crypto.MultiBlockCipher;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface CBCModeCipher
     extends MultiBlockCipher
 {

@@ -6,8 +6,8 @@ import java.math.BigInteger;
 
 /**
  * An interface for different encoding formats for DSA signatures.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface DSAEncoding
 {
     /**

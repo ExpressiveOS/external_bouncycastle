@@ -9,8 +9,8 @@ import com.android.internal.org.bouncycastle.util.Strings;
 
 /**
  * Utility class for converting Base64 data to bytes and back again.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class Base64
 {
     private static final Encoder encoder = new Base64Encoder();

@@ -6,9 +6,7 @@ import java.security.cert.CertPath;
 import java.security.cert.X509Certificate;
 import java.util.Date;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PKIXCertRevocationCheckerParameters
 {
     private final PKIXExtendedParameters paramsPKIX;

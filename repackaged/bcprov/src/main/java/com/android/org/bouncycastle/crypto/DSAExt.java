@@ -6,8 +6,8 @@ import java.math.BigInteger;
 /**
  * An "extended" interface for classes implementing DSA-style algorithms, that provides access to
  * the group order.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface DSAExt
     extends DSA
 {

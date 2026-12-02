@@ -33,9 +33,9 @@ import com.android.org.bouncycastle.util.encoders.Hex;
  *
  *   KeyIdentifier ::= OCTET STRING
  * </pre>
- * @hide This class is not part of the Android public SDK API
  *
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class AuthorityKeyIdentifier
     extends ASN1Object
 {

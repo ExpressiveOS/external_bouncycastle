@@ -7,8 +7,8 @@ import com.android.org.bouncycastle.crypto.constraints.DefaultServiceProperties;
 
 /**
  * The base class for symmetric, or secret, cipher key generators.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class CipherKeyGenerator
 {
     protected SecureRandom  random;

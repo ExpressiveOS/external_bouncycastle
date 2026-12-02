@@ -11,8 +11,8 @@ import com.android.org.bouncycastle.util.encoders.Base64;
 
 /**
  * A generic PEM writer, based on RFC 1421
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PemWriter
     extends BufferedWriter
 {

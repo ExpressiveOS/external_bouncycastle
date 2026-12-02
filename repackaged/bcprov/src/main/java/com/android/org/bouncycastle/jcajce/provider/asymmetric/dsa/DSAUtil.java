@@ -22,8 +22,8 @@ import com.android.org.bouncycastle.util.Fingerprint;
 /**
  * utility class for converting jce/jca DSA objects
  * objects into their org.bouncycastle.crypto counterparts.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DSAUtil
 {
     public static final ASN1ObjectIdentifier[] dsaOids =

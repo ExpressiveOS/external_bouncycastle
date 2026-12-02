@@ -11,8 +11,8 @@ import com.android.internal.org.bouncycastle.util.Arrays;
  * <pre>
  *     LinkageValue ::= OCTET STRING (SIZE(9))
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class LinkageValue
     extends ASN1Object
 {

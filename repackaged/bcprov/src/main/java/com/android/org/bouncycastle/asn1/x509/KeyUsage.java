@@ -22,8 +22,8 @@ import com.android.org.bouncycastle.asn1.DERBitString;
  *         encipherOnly            (7),
  *         decipherOnly            (8) }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class KeyUsage
     extends ASN1Object
 {

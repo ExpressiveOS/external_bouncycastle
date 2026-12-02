@@ -15,8 +15,8 @@ import com.android.internal.org.bouncycastle.asn1.DERSequence;
  *         group-linkage-value GroupLinkageValue OPTIONAL
  *     }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class LinkageData
     extends ASN1Object
 {

@@ -20,8 +20,8 @@ import com.android.internal.org.bouncycastle.asn1.x509.ExtensionsGenerator;
 
 /**
  * General tool for handling the extension described in: https://datatracker.ietf.org/doc/draft-bonnell-lamps-chameleon-certs/
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DeltaCertificateTool
 {
     public static Extension makeDeltaCertificateExtension(boolean isCritical, X509CertificateHolder deltaCert)

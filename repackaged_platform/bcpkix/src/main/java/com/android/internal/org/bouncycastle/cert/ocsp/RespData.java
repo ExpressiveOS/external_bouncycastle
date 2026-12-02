@@ -18,8 +18,8 @@ import com.android.internal.org.bouncycastle.asn1.x509.Extensions;
  *     responses                SEQUENCE OF SingleResponse,
  *     responseExtensions   [1] EXPLICIT Extensions OPTIONAL }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class RespData
 {
     private ResponseData    data;

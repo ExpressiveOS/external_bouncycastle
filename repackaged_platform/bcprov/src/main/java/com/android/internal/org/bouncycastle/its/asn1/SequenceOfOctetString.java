@@ -14,8 +14,8 @@ import com.android.internal.org.bouncycastle.util.Arrays;
  * <pre>
  *     SequenceOfOctetString ::= SEQUENCE (SIZE(0..MAX)) OF OCTET STRING (SIZE(0..MAX))
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SequenceOfOctetString
     extends ASN1Object
 {

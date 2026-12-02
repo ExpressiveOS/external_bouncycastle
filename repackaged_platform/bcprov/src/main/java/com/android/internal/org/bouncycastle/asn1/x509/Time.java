@@ -19,9 +19,7 @@ import com.android.internal.org.bouncycastle.asn1.DERGeneralizedTime;
 import com.android.internal.org.bouncycastle.asn1.DERUTCTime;
 import com.android.internal.org.bouncycastle.asn1.LocaleUtil;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class Time
     extends ASN1Object
     implements ASN1Choice

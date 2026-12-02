@@ -4,9 +4,7 @@ package com.android.internal.org.bouncycastle.crypto.constraints;
 import com.android.internal.org.bouncycastle.crypto.CryptoServiceProperties;
 import com.android.internal.org.bouncycastle.crypto.CryptoServicePurpose;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DefaultServiceProperties
     implements CryptoServiceProperties
 {

@@ -18,8 +18,8 @@ import com.android.org.bouncycastle.util.Arrays;
  *      customizationString  OCTET STRING DEFAULT ''H
  *    }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class KMACwithSHAKE128_params
     extends ASN1Object
 {

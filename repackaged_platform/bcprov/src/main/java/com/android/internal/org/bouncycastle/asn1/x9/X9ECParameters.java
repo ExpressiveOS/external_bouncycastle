@@ -19,8 +19,8 @@ import com.android.internal.org.bouncycastle.util.Arrays;
 /**
  * ASN.1 def for Elliptic-Curve ECParameters structure. See
  * X9.62, for further details.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class X9ECParameters
     extends ASN1Object
     implements X9ObjectIdentifiers

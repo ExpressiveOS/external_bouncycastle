@@ -16,8 +16,8 @@ import java.io.IOException;
  * <p>
  * See {@link ASN1OctetString} for X.690 encoding rules of OCTET-STRING objects.
  * </p>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BEROctetString
     extends ASN1OctetString
 {

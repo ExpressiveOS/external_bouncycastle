@@ -3,9 +3,7 @@ package com.android.internal.org.bouncycastle.crypto.params;
 
 import java.math.BigInteger;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DSAPublicKeyParameters
     extends DSAKeyParameters
 {

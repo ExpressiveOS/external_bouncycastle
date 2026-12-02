@@ -3,8 +3,8 @@ package com.android.internal.org.bouncycastle.math.ec;
 
 /**
  * Class holding precomputation data for fixed-point multiplications.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class FixedPointPreCompInfo implements PreCompInfo
 {
     protected ECPoint offset = null;

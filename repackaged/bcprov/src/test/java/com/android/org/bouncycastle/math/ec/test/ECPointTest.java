@@ -33,8 +33,8 @@ import android.platform.test.annotations.LargeTest;
  * literature values are taken from "Guide to elliptic curve cryptography",
  * Darrel Hankerson, Alfred J. Menezes, Scott Vanstone, 2004, Springer-Verlag
  * New York, Inc.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ECPointTest extends TestCase
 {
     /**
@@ -45,8 +45,8 @@ public class ECPointTest extends TestCase
     private ECPointTest.F2m f2m = null;
     /**
      * Nested class containing sample literature values for <code>Fp</code>.
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class Fp
     {
         private final BigInteger q = new BigInteger("1063");
@@ -73,8 +73,8 @@ public class ECPointTest extends TestCase
     }
     /**
      * Nested class containing sample literature values for <code>F2m</code>.
-     * @hide This class is not part of the Android public SDK API
      */
+    @android.annotation.Hide // This class is not part of the Android public SDK API
     public static class F2m
     {
         // Irreducible polynomial for TPB z^4 + z + 1

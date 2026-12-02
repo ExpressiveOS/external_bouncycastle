@@ -29,8 +29,8 @@ import com.android.org.bouncycastle.asn1.ASN1TaggedObject;
  * <br/>
  * NOTE 2 – It is recommended that it be flagged as non-critical. Flagging it as critical would require all relying parties to understand
  * the extension and the alternative public-key algorithms
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class AltSignatureAlgorithm
     extends ASN1Object
 {

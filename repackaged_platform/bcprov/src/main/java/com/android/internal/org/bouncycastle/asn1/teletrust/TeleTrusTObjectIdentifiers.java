@@ -9,8 +9,8 @@ import com.android.internal.org.bouncycastle.asn1.ASN1ObjectIdentifier;
  * TeleTrusT:
  *   { iso(1) identifier-organization(3) teleTrust(36) algorithm(3)
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface TeleTrusTObjectIdentifiers
 {
     /** 1.3.36.3 */

@@ -12,8 +12,8 @@ import java.io.IOException;
  * and the sorting happens also before serialization (if necesssary).
  * This is different from the way {@link BERSet},{@link DLSet} does things.
  * </p>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class DERSet
     extends ASN1Set
 {

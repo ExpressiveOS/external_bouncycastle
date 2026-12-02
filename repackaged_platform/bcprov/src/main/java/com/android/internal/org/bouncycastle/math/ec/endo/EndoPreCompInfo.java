@@ -4,9 +4,7 @@ package com.android.internal.org.bouncycastle.math.ec.endo;
 import com.android.internal.org.bouncycastle.math.ec.ECPoint;
 import com.android.internal.org.bouncycastle.math.ec.PreCompInfo;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class EndoPreCompInfo implements PreCompInfo
 {
     protected ECEndomorphism endomorphism;

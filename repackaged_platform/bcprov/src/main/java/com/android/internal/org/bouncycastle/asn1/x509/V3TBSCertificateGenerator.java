@@ -27,9 +27,9 @@ import com.android.internal.org.bouncycastle.asn1.x500.X500Name;
  *      extensions        [ 3 ] Extensions OPTIONAL
  *      }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  *
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class V3TBSCertificateGenerator
 {
     DERTaggedObject         version = new DERTaggedObject(true, 0, new ASN1Integer(2));

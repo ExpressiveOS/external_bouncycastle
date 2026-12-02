@@ -13,8 +13,8 @@ import com.android.internal.org.bouncycastle.asn1.DERSequence;
  *         duration Duration
  *     }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class ValidityPeriod
     extends ASN1Object
 {

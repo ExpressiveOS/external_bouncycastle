@@ -96,8 +96,8 @@ import com.android.internal.org.bouncycastle.util.encoders.Hex;
  * For BIT STRING, OCTET STRING and restricted character string types,
  * the constructed form of encoding shall not be used.
  * (Contrast with 8.21.6.)
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class ASN1OctetString
     extends ASN1Primitive
     implements ASN1OctetStringParser

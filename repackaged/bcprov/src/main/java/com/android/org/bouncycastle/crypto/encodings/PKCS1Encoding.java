@@ -15,8 +15,8 @@ import com.android.org.bouncycastle.util.Properties;
 /**
  * this does your basic PKCS 1 v1.5 padding - whether or not you should be using this
  * depends on your application - see PKCS1 Version 2 for details.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class PKCS1Encoding
     implements AsymmetricBlockCipher
 {

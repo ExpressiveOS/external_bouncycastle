@@ -19,8 +19,8 @@ import com.android.internal.org.bouncycastle.util.Arrays;
    aes-nonce        OCTET STRING, -- recommended size is 12 octets
    aes-ICVlen       AES-GCM-ICVlen DEFAULT 12 }
  * </pre>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class GCMParameters
     extends ASN1Object
 {

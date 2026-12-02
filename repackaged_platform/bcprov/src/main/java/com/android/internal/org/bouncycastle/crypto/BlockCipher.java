@@ -4,8 +4,8 @@ package com.android.internal.org.bouncycastle.crypto;
 
 /**
  * Block cipher engines are expected to conform to this interface.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface BlockCipher
 {
     /**

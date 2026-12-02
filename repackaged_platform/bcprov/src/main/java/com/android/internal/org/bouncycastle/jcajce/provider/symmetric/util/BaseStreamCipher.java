@@ -29,9 +29,7 @@ import com.android.internal.org.bouncycastle.crypto.params.ParametersWithIV;
 import com.android.internal.org.bouncycastle.jcajce.PKCS12Key;
 import com.android.internal.org.bouncycastle.jcajce.PKCS12KeyWithParameters;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class BaseStreamCipher
     extends BaseWrapCipher
     implements PBE

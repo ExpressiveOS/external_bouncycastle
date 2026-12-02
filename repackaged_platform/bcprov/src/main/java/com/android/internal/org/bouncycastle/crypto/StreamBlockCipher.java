@@ -4,8 +4,8 @@ package com.android.internal.org.bouncycastle.crypto;
 /**
  * A parent class for block cipher modes that do not require block aligned data to be processed, but can function in
  * a streaming mode.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public abstract class StreamBlockCipher
     extends DefaultMultiBlockCipher
     implements StreamCipher

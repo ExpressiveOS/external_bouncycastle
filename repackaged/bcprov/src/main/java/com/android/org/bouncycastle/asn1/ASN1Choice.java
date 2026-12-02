@@ -21,8 +21,8 @@ package com.android.org.bouncycastle.asn1;
  * NOTE 2 &mdash; The tag used in the identifier octets is the tag of the chosen type,
  * as specified in the ASN.1 definition of the choice type.
  * </blockquote>
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface ASN1Choice
 {
     // marker interface

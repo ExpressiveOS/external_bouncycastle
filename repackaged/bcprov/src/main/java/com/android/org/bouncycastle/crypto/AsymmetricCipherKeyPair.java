@@ -5,8 +5,8 @@ import com.android.org.bouncycastle.crypto.params.AsymmetricKeyParameter;
 
 /**
  * a holding class for public/private parameter pairs.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class AsymmetricCipherKeyPair
 {
     private AsymmetricKeyParameter    publicParam;

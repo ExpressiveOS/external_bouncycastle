@@ -10,9 +10,7 @@ import java.util.Map;
 
 import com.android.internal.org.bouncycastle.util.Iterable;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SignerInformationStore
     implements Iterable<SignerInformation>
 {

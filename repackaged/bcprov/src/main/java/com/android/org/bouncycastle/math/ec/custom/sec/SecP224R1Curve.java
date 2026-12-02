@@ -13,9 +13,7 @@ import com.android.org.bouncycastle.math.ec.ECPoint;
 import com.android.org.bouncycastle.math.raw.Nat224;
 import com.android.org.bouncycastle.util.encoders.Hex;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SecP224R1Curve extends ECCurve.AbstractFp
 {
     public static final BigInteger q = SecP224R1FieldElement.Q;

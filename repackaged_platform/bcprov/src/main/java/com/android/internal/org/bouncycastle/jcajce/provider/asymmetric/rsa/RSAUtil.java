@@ -16,8 +16,8 @@ import com.android.internal.org.bouncycastle.util.Fingerprint;
 /**
  * utility class for converting java.security RSA objects into their
  * org.bouncycastle.crypto counterparts.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class RSAUtil
 {
     public static final ASN1ObjectIdentifier[] rsaOids =

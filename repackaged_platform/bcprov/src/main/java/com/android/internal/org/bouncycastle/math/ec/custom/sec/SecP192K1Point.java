@@ -7,9 +7,7 @@ import com.android.internal.org.bouncycastle.math.ec.ECPoint;
 import com.android.internal.org.bouncycastle.math.raw.Nat;
 import com.android.internal.org.bouncycastle.math.raw.Nat192;
 
-/**
- * @hide This class is not part of the Android public SDK API
- */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SecP192K1Point extends ECPoint.AbstractFp
 {
     SecP192K1Point(ECCurve curve, ECFieldElement x, ECFieldElement y)

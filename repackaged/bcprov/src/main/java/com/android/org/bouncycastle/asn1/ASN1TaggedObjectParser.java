@@ -5,8 +5,8 @@ import java.io.IOException;
 
 /**
  * Interface for the parsing of a generic tagged ASN.1 object.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface ASN1TaggedObjectParser
     extends ASN1Encodable, InMemoryRepresentable
 {

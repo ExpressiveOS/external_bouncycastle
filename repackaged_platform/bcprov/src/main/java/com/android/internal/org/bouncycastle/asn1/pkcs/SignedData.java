@@ -15,8 +15,8 @@ import com.android.internal.org.bouncycastle.asn1.DERTaggedObject;
 
 /**
  * a PKCS#7 signed data object.
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class SignedData
     extends ASN1Object
     implements PKCSObjectIdentifiers

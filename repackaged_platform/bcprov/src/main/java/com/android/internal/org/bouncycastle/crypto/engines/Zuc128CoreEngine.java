@@ -15,8 +15,8 @@ import com.android.internal.org.bouncycastle.util.Memoable;
 /**
  * Zuc128Engine implementation.
  * Based on https://www.gsma.com/aboutus/wp-content/uploads/2014/12/eea3eia3zucv16.pdf
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public class Zuc128CoreEngine
     implements StreamCipher, Memoable
 {

@@ -7,8 +7,8 @@ import com.android.internal.org.bouncycastle.asn1.ASN1ObjectIdentifier;
  * From <a href="https://tools.ietf.org/html/rfc3657">RFC 3657</a>
  * Use of the Camellia Encryption Algorithm
  * in Cryptographic Message Syntax (CMS)
- * @hide This class is not part of the Android public SDK API
  */
+@android.annotation.Hide // This class is not part of the Android public SDK API
 public interface NTTObjectIdentifiers
 {
     /** id-camellia128-cbc; OID 1.2.392.200011.61.1.1.1.2 */
